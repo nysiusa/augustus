@@ -1,0 +1,6305 @@
+{
+  "name": "matrix",
+  "date": "18.10.2026",
+  "time": "01:29:33",
+  "modules": [
+    {
+      "Name": "AntiKnockBack",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "Velocity",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "KillAura",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "BetterItem",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "AutoProjectile",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AutoWeapon",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "Timer",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "TimerRange",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "LegitReach",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "ImprovedJumpReg",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "ImprovedHitReg",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "BowAimBot",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "KeepSprint",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AutoRod",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AntiBot",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "Teams",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "BackTrack",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "CombatHelper",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AutoSoup",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AutoClicker",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AntiFireBall",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "Criticals",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "MotionGraph",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "MoreKB",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "MurderThingy",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "ArrayList",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "ClickGui",
+      "Toggled": false,
+      "Key": 54,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "FastBow",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "COMBAT"
+    },
+    {
+      "Name": "AttackEffects",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "ESP",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "StorageESP",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "BlockAnimation",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "FullBright",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Protector",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "ChinaHat",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "NameTags",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "HUD",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Tracers",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "ItemESP",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Scoreboard",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "BlockESP",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Barriers",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Line",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Ambiance",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Crosshair",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Trajectories",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Projectiles",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "CustomGlint",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "CustomItemPos",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Sprint",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Jesus",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "NoSlowDown",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Speed",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Timer",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Strafe",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Blink",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "TestModule",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "Fly",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "BugUp",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "TargetStrafe",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "FastLadder",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Spider",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "NoWeb",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Step",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "LongJump",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "VClip",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "SafeWalk",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "NoFall",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "AutoArmor",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "InvCleaner",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "ChestStealer",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "Inventory",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "Notifications",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "AutoTool",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "FakeLag",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "Teleport",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "Phase",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "Regen",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "PLAYER"
+    },
+    {
+      "Name": "FastBreak",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "WORLD"
+    },
+    {
+      "Name": "Breaker",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "WORLD"
+    },
+    {
+      "Name": "FastPlace",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "WORLD"
+    },
+    {
+      "Name": "Scaffold",
+      "Toggled": false,
+      "Key": 45,
+      "Category": "WORLD"
+    },
+    {
+      "Name": "Spammer",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "MidClick",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "Disabler",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "AutoPlay",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "AutoRegister",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "AntiAim",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "Fixes",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "AutoWalk",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "StaffDetector",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "Shaders",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "FlagDetector",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "NoOverlay",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "TargetESP",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "Stuck",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MOVEMENT"
+    },
+    {
+      "Name": "Eagle",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "WORLD"
+    },
+    {
+      "Name": "Discordrpc",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "MISC"
+    },
+    {
+      "Name": "Cape",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "DynamicIsland",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "BreakProgress",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "HitMark",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "KeyStrokes",
+      "Toggled": true,
+      "Key": 0,
+      "Category": "RENDER"
+    },
+    {
+      "Name": "CustomDisabler",
+      "Toggled": false,
+      "Key": 0,
+      "Category": "MISC"
+    }
+  ],
+  "settings": [
+    {
+      "SelectedOption": "Legit",
+      "Name": "Mode",
+      "ParentName": "AntiKnockBack",
+      "id": 1
+    },
+    {
+      "SelectedOption": "IntaveBlant",
+      "Name": "IntaveOther",
+      "ParentName": "AntiKnockBack",
+      "id": 2
+    },
+    {
+      "SelectedOption": "SetXZ",
+      "Name": "PolarOther",
+      "ParentName": "AntiKnockBack",
+      "id": 3
+    },
+    {
+      "SelectedOption": "None",
+      "Name": "OtherMode(NoneMode",
+      "ParentName": "AntiKnockBack",
+      "id": 4
+    },
+    {
+      "Value": 0.6600000262260437,
+      "Name": "XZMotion",
+      "ParentName": "AntiKnockBack",
+      "id": 5
+    },
+    {
+      "Value": 6.0,
+      "Name": "MaxHurtTime",
+      "ParentName": "AntiKnockBack",
+      "id": 6
+    },
+    {
+      "Value": 6.0,
+      "Name": "MinHurtTime",
+      "ParentName": "AntiKnockBack",
+      "id": 7
+    },
+    {
+      "Boolean": true,
+      "Name": "OnjectMouseOver",
+      "ParentName": "AntiKnockBack",
+      "id": 8
+    },
+    {
+      "Boolean": true,
+      "Name": "Forward",
+      "ParentName": "AntiKnockBack",
+      "id": 9
+    },
+    {
+      "Boolean": true,
+      "Name": "SwingInProgress",
+      "ParentName": "AntiKnockBack",
+      "id": 10
+    },
+    {
+      "Boolean": true,
+      "Name": "Sprint",
+      "ParentName": "AntiKnockBack",
+      "id": 11
+    },
+    {
+      "Boolean": true,
+      "Name": "NoInGuiJump",
+      "ParentName": "AntiKnockBack",
+      "id": 12
+    },
+    {
+      "Boolean": true,
+      "Name": "Jump",
+      "ParentName": "AntiKnockBack",
+      "id": 13
+    },
+    {
+      "Boolean": false,
+      "Name": "ReduceY",
+      "ParentName": "AntiKnockBack",
+      "id": 14
+    },
+    {
+      "Value": 0.9900000095367432,
+      "Name": "ReduceYValue",
+      "ParentName": "AntiKnockBack",
+      "id": 15
+    },
+    {
+      "Boolean": true,
+      "Name": "OnHurt",
+      "ParentName": "AntiKnockBack",
+      "id": 16
+    },
+    {
+      "Boolean": false,
+      "Name": "HitBug",
+      "ParentName": "AntiKnockBack",
+      "id": 11
+    },
+    {
+      "Boolean": false,
+      "Name": "DeBug",
+      "ParentName": "AntiKnockBack",
+      "id": 17
+    },
+    {
+      "SelectedOption": "Legit",
+      "Name": "Mode",
+      "ParentName": "Velocity",
+      "id": 1
+    },
+    {
+      "Value": 20.0,
+      "Name": "XZVelocity",
+      "ParentName": "Velocity",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "LegitExploitCombat",
+      "ParentName": "Velocity",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "LegitExploitOnlyMove",
+      "ParentName": "Velocity",
+      "id": 7
+    },
+    {
+      "Value": 10.0,
+      "Name": "LegitExploitPacket",
+      "ParentName": "Velocity",
+      "id": 2
+    },
+    {
+      "Value": 20.0,
+      "Name": "YVelocity",
+      "ParentName": "Velocity",
+      "id": 3
+    },
+    {
+      "Value": 0.6,
+      "Name": "XZVelocity",
+      "ParentName": "Velocity",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "Jump",
+      "ParentName": "Velocity",
+      "id": 7
+    },
+    {
+      "Boolean": true,
+      "Name": "Explosion",
+      "ParentName": "Velocity",
+      "id": 4
+    },
+    {
+      "Value": 1.1,
+      "Name": "Push",
+      "ParentName": "Velocity",
+      "id": 7
+    },
+    {
+      "Value": 9.0,
+      "Name": "PushStart",
+      "ParentName": "Velocity",
+      "id": 9
+    },
+    {
+      "Value": 2.0,
+      "Name": "PushEnd",
+      "ParentName": "Velocity",
+      "id": 10
+    },
+    {
+      "Value": 9.0,
+      "Name": "ReverseStart",
+      "ParentName": "Velocity",
+      "id": 12
+    },
+    {
+      "Value": 4.0,
+      "Name": "TickZero",
+      "ParentName": "Velocity",
+      "id": 69
+    },
+    {
+      "Boolean": false,
+      "Name": "TickZeroY",
+      "ParentName": "Velocity",
+      "id": 69
+    },
+    {
+      "Boolean": false,
+      "Name": "ReverseStrafe",
+      "ParentName": "Velocity",
+      "id": 13
+    },
+    {
+      "Boolean": false,
+      "Name": "OnGround",
+      "ParentName": "Velocity",
+      "id": 10
+    },
+    {
+      "Boolean": false,
+      "Name": "HitBug",
+      "ParentName": "Velocity",
+      "id": 11
+    },
+    {
+      "Boolean": false,
+      "Name": "HealthLower",
+      "ParentName": "KillAura",
+      "id": 5348
+    },
+    {
+      "Boolean": false,
+      "Name": "OtherBlocking",
+      "ParentName": "KillAura",
+      "id": 534895
+    },
+    {
+      "Boolean": false,
+      "Name": "GearDiff",
+      "ParentName": "KillAura",
+      "id": 4385654
+    },
+    {
+      "Boolean": false,
+      "Name": "Health",
+      "ParentName": "KillAura",
+      "id": 1472389
+    },
+    {
+      "Boolean": false,
+      "Name": "Range",
+      "ParentName": "KillAura",
+      "id": 8494326
+    },
+    {
+      "Value": 3.8,
+      "Name": "AimTargetRange",
+      "ParentName": "KillAura",
+      "id": 1
+    },
+    {
+      "Value": 3.5,
+      "Name": "AttackRange",
+      "ParentName": "KillAura",
+      "id": 2
+    },
+    {
+      "Value": 500.0,
+      "Name": "TargetDelay",
+      "ParentName": "KillAura",
+      "id": 3
+    },
+    {
+      "Value": 40.0,
+      "Name": "YawMoveSpeedMin",
+      "ParentName": "KillAura",
+      "id": 64
+    },
+    {
+      "Value": 40.0,
+      "Name": "YawMoveSpeedMax",
+      "ParentName": "KillAura",
+      "id": 4
+    },
+    {
+      "Value": 40.0,
+      "Name": "PitchMoveSpeedMin",
+      "ParentName": "KillAura",
+      "id": 65
+    },
+    {
+      "Value": 40.0,
+      "Name": "PitchMoveSpeedMax",
+      "ParentName": "KillAura",
+      "id": 5
+    },
+    {
+      "SelectedOption": "Noraml",
+      "Name": "ClickMode",
+      "ParentName": "KillAura",
+      "id": 7
+    },
+    {
+      "Value": 10.0,
+      "Name": "MinCPS",
+      "ParentName": "KillAura",
+      "id": 6
+    },
+    {
+      "Value": 12.0,
+      "Name": "MaxCPS",
+      "ParentName": "KillAura",
+      "id": 46445
+    },
+    {
+      "Value": 40.0,
+      "Name": "MinAttackDelay",
+      "ParentName": "KillAura",
+      "id": 8
+    },
+    {
+      "Value": 40.0,
+      "Name": "MaxAttackDelay",
+      "ParentName": "KillAura",
+      "id": 9
+    },
+    {
+      "Value": 1.0,
+      "Name": "MinFunctionCps",
+      "ParentName": "KillAura",
+      "id": 10
+    },
+    {
+      "Value": 1.0,
+      "Name": "MaxFunctionCps",
+      "ParentName": "KillAura",
+      "id": 11
+    },
+    {
+      "Value": 0.0,
+      "Name": "MinFunctionSizeOff",
+      "ParentName": "KillAura",
+      "id": 12
+    },
+    {
+      "Value": 0.0,
+      "Name": "MaxFunctionSizeOff",
+      "ParentName": "KillAura",
+      "id": 13
+    },
+    {
+      "Value": 4.0,
+      "Name": "GaussisanFuctionValue",
+      "ParentName": "KillAura",
+      "id": 14
+    },
+    {
+      "Value": 5.0,
+      "Name": "MinGFuctionCps",
+      "ParentName": "KillAura",
+      "id": 15
+    },
+    {
+      "Value": 10.0,
+      "Name": "MaxGFuctionCps",
+      "ParentName": "KillAura",
+      "id": 16
+    },
+    {
+      "Value": 10.0,
+      "Name": "MaxHurtTimeCps",
+      "ParentName": "KillAura",
+      "id": 17
+    },
+    {
+      "Value": 10.0,
+      "Name": "MinHurtTimeCps",
+      "ParentName": "KillAura",
+      "id": 18
+    },
+    {
+      "Value": 10.0,
+      "Name": "MinNoramlCps",
+      "ParentName": "KillAura",
+      "id": 19
+    },
+    {
+      "Value": 10.0,
+      "Name": "MaxNoramlCps",
+      "ParentName": "KillAura",
+      "id": 20
+    },
+    {
+      "Value": 10.0,
+      "Name": "MaxReduceCps",
+      "ParentName": "KillAura",
+      "id": 21
+    },
+    {
+      "Value": 10.0,
+      "Name": "MinReduceCps",
+      "ParentName": "KillAura",
+      "id": 22
+    },
+    {
+      "Boolean": true,
+      "Name": "GommeFix",
+      "ParentName": "KillAura",
+      "id": 3284
+    },
+    {
+      "Boolean": true,
+      "Name": "GrimFunny",
+      "ParentName": "KillAura",
+      "id": 2356
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyAimTarget",
+      "ParentName": "KillAura",
+      "id": 8764534
+    },
+    {
+      "Boolean": false,
+      "Name": "NonSilentRotation",
+      "ParentName": "KillAura",
+      "id": 8764534
+    },
+    {
+      "Value": 100.0,
+      "Name": "HitChance",
+      "ParentName": "KillAura",
+      "id": 7
+    },
+    {
+      "Value": 0.25,
+      "Name": "RStrength",
+      "ParentName": "KillAura",
+      "id": 8
+    },
+    {
+      "Boolean": true,
+      "Name": "Player",
+      "ParentName": "KillAura",
+      "id": 9
+    },
+    {
+      "Boolean": false,
+      "Name": "Mob",
+      "ParentName": "KillAura",
+      "id": 10
+    },
+    {
+      "Boolean": false,
+      "Name": "Animal",
+      "ParentName": "KillAura",
+      "id": 11
+    },
+    {
+      "Boolean": false,
+      "Name": "Villager",
+      "ParentName": "KillAura",
+      "id": 12
+    },
+    {
+      "Boolean": false,
+      "Name": "ArmorStand",
+      "ParentName": "KillAura",
+      "id": 13
+    },
+    {
+      "Boolean": true,
+      "Name": "Invisible",
+      "ParentName": "KillAura",
+      "id": 888
+    },
+    {
+      "Boolean": false,
+      "Name": "Interpolation",
+      "ParentName": "KillAura",
+      "id": 14
+    },
+    {
+      "Value": 170.0,
+      "Name": "YawMin",
+      "ParentName": "KillAura",
+      "id": 8166777
+    },
+    {
+      "Value": 180.0,
+      "Name": "YawMax",
+      "ParentName": "KillAura",
+      "id": 8166177
+    },
+    {
+      "Value": 170.0,
+      "Name": "PitchMin",
+      "ParentName": "KillAura",
+      "id": 8166377
+    },
+    {
+      "Value": 180.0,
+      "Name": "PitchMax",
+      "ParentName": "KillAura",
+      "id": 5166777
+    },
+    {
+      "Value": 0.001,
+      "Name": "IHMin",
+      "ParentName": "KillAura",
+      "id": 1234688
+    },
+    {
+      "Value": 2.0,
+      "Name": "IHMax",
+      "ParentName": "KillAura",
+      "id": 1234688
+    },
+    {
+      "Boolean": false,
+      "Name": "SmoothRotate",
+      "ParentName": "KillAura",
+      "id": 15
+    },
+    {
+      "Boolean": false,
+      "Name": "StopOnTarget",
+      "ParentName": "KillAura",
+      "id": 17
+    },
+    {
+      "Boolean": false,
+      "Name": "SmartHit (use v2 below)",
+      "ParentName": "KillAura",
+      "id": 951
+    },
+    {
+      "Boolean": true,
+      "Name": "RealClickMouse",
+      "ParentName": "KillAura",
+      "id": 6549
+    },
+    {
+      "Boolean": true,
+      "Name": "PolarClickMOde",
+      "ParentName": "KillAura",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "PerfectHit",
+      "ParentName": "KillAura",
+      "id": 90
+    },
+    {
+      "Boolean": true,
+      "Name": "PHIntave",
+      "ParentName": "KillAura",
+      "id": 90
+    },
+    {
+      "Boolean": true,
+      "Name": "SmartHitv2",
+      "ParentName": "KillAura",
+      "id": 12521
+    },
+    {
+      "SelectedOption": "Simple",
+      "Name": "SmartHitMode",
+      "ParentName": "KillAura",
+      "id": 5623456
+    },
+    {
+      "Boolean": true,
+      "Name": "ResetTick",
+      "ParentName": "KillAura",
+      "id": 76587
+    },
+    {
+      "Boolean": false,
+      "Name": "ResetTickTimer",
+      "ParentName": "KillAura",
+      "id": 23478
+    },
+    {
+      "Value": 3500.0,
+      "Name": "ResetTickTime(ms)",
+      "ParentName": "KillAura",
+      "id": 234567
+    },
+    {
+      "Boolean": true,
+      "Name": "AdvancedClicking",
+      "ParentName": "KillAura",
+      "id": 43566
+    },
+    {
+      "Value": 20.0,
+      "Name": "cpsCap",
+      "ParentName": "KillAura",
+      "id": 23465
+    },
+    {
+      "Value": 19.0,
+      "Name": "cpsCapRMin",
+      "ParentName": "KillAura",
+      "id": 3145672
+    },
+    {
+      "Value": 20.0,
+      "Name": "cpsCapRMax",
+      "ParentName": "KillAura",
+      "id": 876534
+    },
+    {
+      "Boolean": true,
+      "Name": "Spikes",
+      "ParentName": "KillAura",
+      "id": 43567563
+    },
+    {
+      "Value": 2000.0,
+      "Name": "SpikesDelayMin",
+      "ParentName": "KillAura",
+      "id": 325436765
+    },
+    {
+      "Value": 3500.0,
+      "Name": "SpikesDelayMax",
+      "ParentName": "KillAura",
+      "id": 5347624
+    },
+    {
+      "Value": 400.0,
+      "Name": "SpikesDurationMin",
+      "ParentName": "KillAura",
+      "id": 1321356785
+    },
+    {
+      "Value": 800.0,
+      "Name": "SpikesDurationMax",
+      "ParentName": "KillAura",
+      "id": 23432543
+    },
+    {
+      "Value": 8.0,
+      "Name": "minSCPS",
+      "ParentName": "KillAura",
+      "id": 76234325
+    },
+    {
+      "Value": 10.0,
+      "Name": "maxSCPS",
+      "ParentName": "KillAura",
+      "id": 568346
+    },
+    {
+      "Boolean": false,
+      "Name": "Drops",
+      "ParentName": "KillAura",
+      "id": 575686754
+    },
+    {
+      "Value": 7000.0,
+      "Name": "DropsDelayMin",
+      "ParentName": "KillAura",
+      "id": 3456765
+    },
+    {
+      "Value": 8500.0,
+      "Name": "DropsDelayMax",
+      "ParentName": "KillAura",
+      "id": 756645367
+    },
+    {
+      "Value": 2000.0,
+      "Name": "DropsDurationMin",
+      "ParentName": "KillAura",
+      "id": 23564667
+    },
+    {
+      "Value": 3000.0,
+      "Name": "DropsDurationMax",
+      "ParentName": "KillAura",
+      "id": 875466
+    },
+    {
+      "Value": 4.0,
+      "Name": "minDCPS",
+      "ParentName": "KillAura",
+      "id": 32453467
+    },
+    {
+      "Value": 6.0,
+      "Name": "maxDCPS",
+      "ParentName": "KillAura",
+      "id": 87656653
+    },
+    {
+      "Boolean": true,
+      "Name": "MoveFix",
+      "ParentName": "KillAura",
+      "id": 18
+    },
+    {
+      "Boolean": true,
+      "Name": "SilentMove",
+      "ParentName": "KillAura",
+      "id": 19
+    },
+    {
+      "Boolean": true,
+      "Name": "AttackHitVelocity",
+      "ParentName": "KillAura",
+      "id": 78
+    },
+    {
+      "Boolean": true,
+      "Name": "SmartAimTarget",
+      "ParentName": "KillAura",
+      "id": 20
+    },
+    {
+      "Boolean": false,
+      "Name": "ThroughWalls",
+      "ParentName": "KillAura",
+      "id": 21
+    },
+    {
+      "Boolean": true,
+      "Name": "SlowDown",
+      "ParentName": "KillAura",
+      "id": 23
+    },
+    {
+      "Boolean": true,
+      "Name": "CoolDown",
+      "ParentName": "KillAura",
+      "id": 1338
+    },
+    {
+      "Boolean": false,
+      "Name": "PreHit",
+      "ParentName": "KillAura",
+      "id": 24
+    },
+    {
+      "Boolean": false,
+      "Name": "InInv",
+      "ParentName": "KillAura",
+      "id": 43
+    },
+    {
+      "Boolean": false,
+      "Name": "Randomize",
+      "ParentName": "KillAura",
+      "id": 44
+    },
+    {
+      "Boolean": false,
+      "Name": "Block",
+      "ParentName": "KillAura",
+      "id": 45
+    },
+    {
+      "Boolean": false,
+      "Name": "Multi",
+      "ParentName": "KillAura",
+      "id": 1337
+    },
+    {
+      "Boolean": false,
+      "Name": "Heuristics",
+      "ParentName": "KillAura",
+      "id": 46
+    },
+    {
+      "Value": 0.2,
+      "Name": "BoxSize",
+      "ParentName": "KillAura",
+      "id": 345767
+    },
+    {
+      "Boolean": false,
+      "Name": "HazeRange",
+      "ParentName": "KillAura",
+      "id": 4343905
+    },
+    {
+      "Value": 0.5,
+      "Name": "HazeAdd",
+      "ParentName": "KillAura",
+      "id": 4343906
+    },
+    {
+      "Value": 4.5,
+      "Name": "HazeMax",
+      "ParentName": "KillAura",
+      "id": 4343907
+    },
+    {
+      "Boolean": false,
+      "Name": "Intave",
+      "ParentName": "KillAura",
+      "id": 77
+    },
+    {
+      "Boolean": true,
+      "Name": "AdvancedRots",
+      "ParentName": "KillAura",
+      "id": 66
+    },
+    {
+      "Boolean": true,
+      "Name": "RayTrace",
+      "ParentName": "KillAura",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "BetterHit",
+      "ParentName": "KillAura",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Advanced",
+      "Name": "Mode",
+      "ParentName": "KillAura",
+      "id": 99999999
+    },
+    {
+      "SelectedOption": "Basic",
+      "Name": "MovefixMode",
+      "ParentName": "KillAura",
+      "id": 42
+    },
+    {
+      "Name": "Targets",
+      "ParentName": "KillAura",
+      "id": 31
+    },
+    {
+      "SelectedOption": "Distance",
+      "Name": "TargetSort",
+      "ParentName": "KillAura",
+      "id": 26
+    },
+    {
+      "SelectedOption": "Basic",
+      "Name": "Randomize",
+      "ParentName": "KillAura",
+      "id": 27
+    },
+    {
+      "SelectedOption": "Legit",
+      "Name": "RangeMode",
+      "ParentName": "KillAura",
+      "id": 28
+    },
+    {
+      "SelectedOption": "Legit",
+      "Name": "AttackMode",
+      "ParentName": "KillAura",
+      "id": 30
+    },
+    {
+      "SelectedOption": "Basic",
+      "Name": "BlockMode",
+      "ParentName": "KillAura",
+      "id": 29
+    },
+    {
+      "Boolean": false,
+      "Name": "SmartBlock",
+      "ParentName": "KillAura",
+      "id": 342356
+    },
+    {
+      "Name": "BlockConditions",
+      "ParentName": "KillAura",
+      "id": 47328
+    },
+    {
+      "Value": 10.0,
+      "Name": "BlockHealth",
+      "ParentName": "KillAura",
+      "id": 43443507
+    },
+    {
+      "Value": 3.0,
+      "Name": "BlockRange",
+      "ParentName": "KillAura",
+      "id": 4378962
+    },
+    {
+      "Value": 9.0,
+      "Name": "StartBlock",
+      "ParentName": "KillAura",
+      "id": 38
+    },
+    {
+      "Value": 2.0,
+      "Name": "EndBlock",
+      "ParentName": "KillAura",
+      "id": 39
+    },
+    {
+      "Value": 8.0,
+      "Name": "Unblock",
+      "ParentName": "KillAura",
+      "id": 39
+    },
+    {
+      "Boolean": true,
+      "Name": "UnblockHit",
+      "ParentName": "KillAura",
+      "id": 40
+    },
+    {
+      "Boolean": false,
+      "Name": "UnblockHitOnly",
+      "ParentName": "KillAura",
+      "id": 41
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "KillAura",
+      "id": 123
+    },
+    {
+      "SelectedOption": "Noraml",
+      "Name": "Mode",
+      "ParentName": "AutoProjectile",
+      "id": 3
+    },
+    {
+      "Value": 8.0,
+      "Name": "Range",
+      "ParentName": "AutoProjectile",
+      "id": 22134
+    },
+    {
+      "Boolean": true,
+      "Name": "RightClickThrow",
+      "ParentName": "AutoProjectile",
+      "id": 22716
+    },
+    {
+      "Boolean": true,
+      "Name": "NoWhenConsume",
+      "ParentName": "AutoProjectile",
+      "id": 13211
+    },
+    {
+      "Value": 420.0,
+      "Name": "Delay",
+      "ParentName": "AutoProjectile",
+      "id": 3113
+    },
+    {
+      "Boolean": true,
+      "Name": "Predict",
+      "ParentName": "AutoProjectile",
+      "id": 2331
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyKillAura",
+      "ParentName": "AutoProjectile",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "FriendCheck",
+      "ParentName": "AutoProjectile",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "TeamsCheck",
+      "ParentName": "AutoProjectile",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "AutoThrow",
+      "ParentName": "AutoProjectile",
+      "id": 112199
+    },
+    {
+      "Boolean": false,
+      "Name": "AutoRod",
+      "ParentName": "AutoProjectile",
+      "id": 112200
+    },
+    {
+      "Boolean": true,
+      "Name": "SwitchBack",
+      "ParentName": "AutoWeapon",
+      "id": 4104
+    },
+    {
+      "Value": 0.87,
+      "Name": "Time",
+      "ParentName": "Timer",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Before",
+      "Name": "BoostMode",
+      "ParentName": "TimerRange",
+      "id": 17
+    },
+    {
+      "Value": 100.0,
+      "Name": "Delay",
+      "ParentName": "TimerRange",
+      "id": 1
+    },
+    {
+      "Value": 3.8,
+      "Name": "FarStartRange",
+      "ParentName": "TimerRange",
+      "id": 2
+    },
+    {
+      "Value": 3.0,
+      "Name": "NearToStopDistance",
+      "ParentName": "TimerRange",
+      "id": 3
+    },
+    {
+      "Value": 10.0,
+      "Name": "TimerBoost",
+      "ParentName": "TimerRange",
+      "id": 4
+    },
+    {
+      "Value": 0.2,
+      "Name": "LowTimer",
+      "ParentName": "TimerRange",
+      "id": 5
+    },
+    {
+      "Value": 10.0,
+      "Name": "SlowTick",
+      "ParentName": "TimerRange",
+      "id": 6
+    },
+    {
+      "Value": 10.0,
+      "Name": "FastTick",
+      "ParentName": "TimerRange",
+      "id": 7
+    },
+    {
+      "Value": 1.0,
+      "Name": "ChargeMultiplier",
+      "ParentName": "TimerRange",
+      "id": 8
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyMoveingRelease",
+      "ParentName": "TimerRange",
+      "id": 9
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyGroundRelease",
+      "ParentName": "TimerRange",
+      "id": 10
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyKillAura",
+      "ParentName": "TimerRange",
+      "id": 11
+    },
+    {
+      "Boolean": true,
+      "Name": "NoInFluidTiming",
+      "ParentName": "TimerRange",
+      "id": 12
+    },
+    {
+      "Boolean": true,
+      "Name": "PreTiming",
+      "ParentName": "TimerRange",
+      "id": 13
+    },
+    {
+      "Boolean": false,
+      "Name": "BlinkLoad",
+      "ParentName": "TimerRange",
+      "id": 14
+    },
+    {
+      "Boolean": false,
+      "Name": "Suffix",
+      "ParentName": "TimerRange",
+      "id": 15
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "TimerRange",
+      "id": 16
+    },
+    {
+      "SelectedOption": "Packet",
+      "Name": "Mode",
+      "ParentName": "LegitReach",
+      "id": 298
+    },
+    {
+      "Boolean": true,
+      "Name": "Velocity",
+      "ParentName": "LegitReach",
+      "id": 11835
+    },
+    {
+      "Boolean": true,
+      "Name": "ExplosionVelocity",
+      "ParentName": "LegitReach",
+      "id": 9272
+    },
+    {
+      "Boolean": true,
+      "Name": "TimeUpdate",
+      "ParentName": "LegitReach",
+      "id": 2644
+    },
+    {
+      "Boolean": true,
+      "Name": "KeepAlive",
+      "ParentName": "LegitReach",
+      "id": 13599
+    },
+    {
+      "Boolean": false,
+      "Name": "S32",
+      "ParentName": "LegitReach",
+      "id": 13878
+    },
+    {
+      "Boolean": true,
+      "Name": "Players",
+      "ParentName": "LegitReach",
+      "id": 1265
+    },
+    {
+      "Boolean": true,
+      "Name": "Animals",
+      "ParentName": "LegitReach",
+      "id": 127
+    },
+    {
+      "Boolean": true,
+      "Name": "Monsters",
+      "ParentName": "LegitReach",
+      "id": 14517
+    },
+    {
+      "Boolean": true,
+      "Name": "Invisibles",
+      "ParentName": "LegitReach",
+      "id": 3961
+    },
+    {
+      "Name": "PacketsToDelay",
+      "ParentName": "LegitReach",
+      "id": 12249
+    },
+    {
+      "Name": "Targets",
+      "ParentName": "LegitReach",
+      "id": 10002
+    },
+    {
+      "Value": 450.0,
+      "Name": "Delay",
+      "ParentName": "LegitReach",
+      "id": 16269
+    },
+    {
+      "Value": 6.0,
+      "Name": "MaxRange",
+      "ParentName": "LegitReach",
+      "id": 6005
+    },
+    {
+      "Value": 2.9,
+      "Name": "MinRange",
+      "ParentName": "LegitReach",
+      "id": 4988
+    },
+    {
+      "Value": 3.2,
+      "Name": "MaxStartRange",
+      "ParentName": "LegitReach",
+      "id": 2961
+    },
+    {
+      "Value": 5.0,
+      "Name": "MaxActiveRange",
+      "ParentName": "LegitReach",
+      "id": 12772
+    },
+    {
+      "Value": 100.0,
+      "Name": "MinDelay",
+      "ParentName": "LegitReach",
+      "id": 3435
+    },
+    {
+      "Value": 200.0,
+      "Name": "MaxDelay",
+      "ParentName": "LegitReach",
+      "id": 10936
+    },
+    {
+      "Value": 20.0,
+      "Name": "PacketLimitation",
+      "ParentName": "LegitReach",
+      "id": 109236
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyWhenNeeded",
+      "ParentName": "LegitReach",
+      "id": 6287
+    },
+    {
+      "Value": 6.0,
+      "Name": "MaxHurtTime",
+      "ParentName": "LegitReach",
+      "id": 1959
+    },
+    {
+      "Value": 3.2,
+      "Name": "MinReleaseRange",
+      "ParentName": "LegitReach",
+      "id": 15324
+    },
+    {
+      "Boolean": true,
+      "Name": "LimitPacketAmount",
+      "ParentName": "LegitReach",
+      "id": 4373
+    },
+    {
+      "Boolean": true,
+      "Name": "SyncHTPing",
+      "ParentName": "LegitReach",
+      "id": 473
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyKillAura",
+      "ParentName": "LegitReach",
+      "id": 5503
+    },
+    {
+      "Boolean": true,
+      "Name": "ReleaseOnVelocity",
+      "ParentName": "LegitReach",
+      "id": 3705
+    },
+    {
+      "Boolean": true,
+      "Name": "ReleaseOnFlag",
+      "ParentName": "LegitReach",
+      "id": 12729
+    },
+    {
+      "Boolean": true,
+      "Name": "CancelPost",
+      "ParentName": "LegitReach",
+      "id": 4080
+    },
+    {
+      "Boolean": true,
+      "Name": "CancelC07",
+      "ParentName": "LegitReach",
+      "id": 14604
+    },
+    {
+      "Boolean": true,
+      "Name": "CancelC08",
+      "ParentName": "LegitReach",
+      "id": 12842
+    },
+    {
+      "Boolean": true,
+      "Name": "CancelPostDebug",
+      "ParentName": "LegitReach",
+      "id": 14437
+    },
+    {
+      "Boolean": true,
+      "Name": "StorePost",
+      "ParentName": "LegitReach",
+      "id": 15119
+    },
+    {
+      "Boolean": true,
+      "Name": "StoreC0A",
+      "ParentName": "LegitReach",
+      "id": 10769
+    },
+    {
+      "Boolean": true,
+      "Name": "StoreC02",
+      "ParentName": "LegitReach",
+      "id": 1415
+    },
+    {
+      "Boolean": true,
+      "Name": "StoreC0E",
+      "ParentName": "LegitReach",
+      "id": 11522
+    },
+    {
+      "Boolean": true,
+      "Name": "StorePostDebug",
+      "ParentName": "LegitReach",
+      "id": 11593
+    },
+    {
+      "Boolean": true,
+      "Name": "RenderEntity",
+      "ParentName": "LegitReach",
+      "id": 12165
+    },
+    {
+      "Boolean": false,
+      "Name": "Suffix",
+      "ParentName": "LegitReach",
+      "id": 14891
+    },
+    {
+      "Boolean": false,
+      "Name": "CustomJumpDelay",
+      "ParentName": "ImprovedJumpReg",
+      "id": 3
+    },
+    {
+      "Value": 1.0,
+      "Name": "JumpDelay",
+      "ParentName": "ImprovedJumpReg",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "Ai,ThroughWalls",
+      "ParentName": "BowAimBot",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "AimInvisibles",
+      "ParentName": "BowAimBot",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "AimDeads",
+      "ParentName": "BowAimBot",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Silent",
+      "Name": "MoveMode",
+      "ParentName": "BowAimBot",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "Auto3rd",
+      "ParentName": "BowAimBot",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "Tracers",
+      "ParentName": "BowAimBot",
+      "id": 6
+    },
+    {
+      "Boolean": true,
+      "Name": "ESP",
+      "ParentName": "BowAimBot",
+      "id": 7
+    },
+    {
+      "Name": "ShowTarget",
+      "ParentName": "BowAimBot",
+      "id": 524356
+    },
+    {
+      "Boolean": true,
+      "Name": "IgnoreKillAura",
+      "ParentName": "KeepSprint",
+      "id": 2781
+    },
+    {
+      "Value": 4.0,
+      "Name": "MinRodRange",
+      "ParentName": "AutoRod",
+      "id": 1
+    },
+    {
+      "Value": 8.0,
+      "Name": "MaxRodRange",
+      "ParentName": "AutoRod",
+      "id": 2
+    },
+    {
+      "Value": 100.0,
+      "Name": "MinDelay",
+      "ParentName": "AutoRod",
+      "id": 3
+    },
+    {
+      "Value": 200.0,
+      "Name": "MaxDelay",
+      "ParentName": "AutoRod",
+      "id": 4
+    },
+    {
+      "Value": 100.0,
+      "Name": "SwitchBackDelay",
+      "ParentName": "AutoRod",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "ResetSlot",
+      "ParentName": "AutoRod",
+      "id": 6
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyInCombat",
+      "ParentName": "AutoRod",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyKillAura",
+      "ParentName": "AutoRod",
+      "id": 8
+    },
+    {
+      "Boolean": true,
+      "Name": "Tab",
+      "ParentName": "AntiBot",
+      "id": 7
+    },
+    {
+      "Boolean": true,
+      "Name": "LivingTime",
+      "ParentName": "AntiBot",
+      "id": 6
+    },
+    {
+      "Value": 40.0,
+      "Name": "LivingTicks",
+      "ParentName": "AntiBot",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "CustomNameTag",
+      "ParentName": "AntiBot",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "EntityID",
+      "ParentName": "AntiBot",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "Matrix",
+      "ParentName": "AntiBot",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "Hypixel",
+      "ParentName": "AntiBot",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "ScoreBoard",
+      "ParentName": "Teams",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "NameColor",
+      "ParentName": "Teams",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "ArmorColor",
+      "ParentName": "Teams",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "GommeSE",
+      "ParentName": "Teams",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "ClearOnWorld",
+      "ParentName": "Teams",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "ListTeammates",
+      "ParentName": "Teams",
+      "id": 6
+    },
+    {
+      "Value": 6.0,
+      "Name": "MaxHitRange",
+      "ParentName": "BackTrack",
+      "id": 6
+    },
+    {
+      "Value": 4000.0,
+      "Name": "Time",
+      "ParentName": "BackTrack",
+      "id": 7
+    },
+    {
+      "Boolean": true,
+      "Name": "PlayerESP",
+      "ParentName": "BackTrack",
+      "id": 14
+    },
+    {
+      "Boolean": true,
+      "Name": "ESP",
+      "ParentName": "BackTrack",
+      "id": 14
+    },
+    {
+      "Name": "ESPMode",
+      "ParentName": "BackTrack",
+      "id": 31
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyWhenNeed",
+      "ParentName": "BackTrack",
+      "id": 19
+    },
+    {
+      "Boolean": true,
+      "Name": "Player",
+      "ParentName": "BackTrack",
+      "id": 9
+    },
+    {
+      "Boolean": true,
+      "Name": "Mob",
+      "ParentName": "BackTrack",
+      "id": 10
+    },
+    {
+      "Boolean": true,
+      "Name": "Animal",
+      "ParentName": "BackTrack",
+      "id": 11
+    },
+    {
+      "Boolean": true,
+      "Name": "Villager",
+      "ParentName": "BackTrack",
+      "id": 12
+    },
+    {
+      "Boolean": true,
+      "Name": "ArmorStand",
+      "ParentName": "BackTrack",
+      "id": 13
+    },
+    {
+      "Name": "Targets",
+      "ParentName": "BackTrack",
+      "id": 31
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyKillAura",
+      "ParentName": "BackTrack",
+      "id": 18
+    },
+    {
+      "Value": 4.0,
+      "Name": "PreAimRange",
+      "ParentName": "BackTrack",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "Velocity",
+      "ParentName": "BackTrack",
+      "id": 14
+    },
+    {
+      "Boolean": true,
+      "Name": "ExplosionVelocity",
+      "ParentName": "BackTrack",
+      "id": 15
+    },
+    {
+      "Boolean": true,
+      "Name": "TimeUpdate",
+      "ParentName": "BackTrack",
+      "id": 16
+    },
+    {
+      "Boolean": true,
+      "Name": "KeepAlive",
+      "ParentName": "BackTrack",
+      "id": 17
+    },
+    {
+      "Name": "PacketsToDelay",
+      "ParentName": "BackTrack",
+      "id": 32
+    },
+    {
+      "Boolean": false,
+      "Name": "AntiBurning",
+      "ParentName": "CombatHelper",
+      "id": 112111
+    },
+    {
+      "Boolean": false,
+      "Name": "CollectWater",
+      "ParentName": "CombatHelper",
+      "id": 112077
+    },
+    {
+      "Boolean": false,
+      "Name": "AutoThrow",
+      "ParentName": "CombatHelper",
+      "id": 112199
+    },
+    {
+      "Boolean": false,
+      "Name": "AutoRod",
+      "ParentName": "CombatHelper",
+      "id": 112200
+    },
+    {
+      "Value": 13.0,
+      "Name": "Health",
+      "ParentName": "AutoSoup",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "Drop",
+      "ParentName": "AutoSoup",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "Fill",
+      "ParentName": "AutoSoup",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoOpen",
+      "ParentName": "AutoSoup",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoClose",
+      "ParentName": "AutoSoup",
+      "id": 5
+    },
+    {
+      "Value": 50.0,
+      "Name": "MinDelay",
+      "ParentName": "AutoClicker",
+      "id": 1
+    },
+    {
+      "Value": 110.0,
+      "Name": "MaxDelay",
+      "ParentName": "AutoClicker",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "Smart",
+      "ParentName": "AutoClicker",
+      "id": 20
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyOnTarget",
+      "ParentName": "AutoClicker",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "Rotate",
+      "ParentName": "AntiFireBall",
+      "id": 13141
+    },
+    {
+      "Value": 60.0,
+      "Name": "YawSpeed",
+      "ParentName": "AntiFireBall",
+      "id": 10015
+    },
+    {
+      "Value": 60.0,
+      "Name": "PitchSpeed",
+      "ParentName": "AntiFireBall",
+      "id": 11614
+    },
+    {
+      "Value": 4.0,
+      "Name": "PreAimRange",
+      "ParentName": "AntiFireBall",
+      "id": 3219
+    },
+    {
+      "Value": 60.0,
+      "Name": "Delay",
+      "ParentName": "AntiFireBall",
+      "id": 13446
+    },
+    {
+      "Value": 4.0,
+      "Name": "Range",
+      "ParentName": "AntiFireBall",
+      "id": 15912
+    },
+    {
+      "Boolean": true,
+      "Name": "MoveFix",
+      "ParentName": "AntiFireBall",
+      "id": 16373
+    },
+    {
+      "Boolean": true,
+      "Name": "SlowDown",
+      "ParentName": "AntiFireBall",
+      "id": 11198
+    },
+    {
+      "Value": 10.0,
+      "Name": "TicksExisted",
+      "ParentName": "AntiFireBall",
+      "id": 7959
+    },
+    {
+      "SelectedOption": "NoGround",
+      "Name": "Mode",
+      "ParentName": "Criticals",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "RGB",
+      "ParentName": "MotionGraph",
+      "id": 136
+    },
+    {
+      "Value": 180.0,
+      "Name": "Width",
+      "ParentName": "MotionGraph",
+      "id": 3167
+    },
+    {
+      "Value": 5.0,
+      "Name": "Height",
+      "ParentName": "MotionGraph",
+      "id": 2472
+    },
+    {
+      "Value": -210.0,
+      "Name": "YOffset",
+      "ParentName": "MotionGraph",
+      "id": 2472
+    },
+    {
+      "SelectedOption": "Legit",
+      "Name": "Mode",
+      "ParentName": "MoreKB",
+      "id": 1
+    },
+    {
+      "SelectedOption": "LegitFast",
+      "Name": "LegtiMode",
+      "ParentName": "MoreKB",
+      "id": 2
+    },
+    {
+      "SelectedOption": "FastSprint",
+      "Name": "SprintMode",
+      "ParentName": "MoreKB",
+      "id": 3
+    },
+    {
+      "SelectedOption": "ExtraPacket",
+      "Name": "PacketMode",
+      "ParentName": "MoreKB",
+      "id": 4
+    },
+    {
+      "Value": 50.0,
+      "Name": "LegitFastDelay",
+      "ParentName": "MoreKB",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyMovement",
+      "ParentName": "MoreKB",
+      "id": 5
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "CustomColor",
+      "ParentName": "ArrayList",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Default",
+      "Name": "Mode",
+      "ParentName": "ArrayList",
+      "id": 23638
+    },
+    {
+      "SelectedOption": "Right",
+      "Name": "Side",
+      "ParentName": "ArrayList",
+      "id": 3
+    },
+    {
+      "SelectedOption": "Length",
+      "Name": "Sorting",
+      "ParentName": "ArrayList",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "RandomColor",
+      "ParentName": "ArrayList",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "ArrayList",
+      "id": 11
+    },
+    {
+      "SelectedOption": "Astolfo",
+      "Name": "RainbowMode",
+      "ParentName": "ArrayList",
+      "id": 4324
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowOffset",
+      "ParentName": "ArrayList",
+      "id": 142
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "ArrayList",
+      "id": 12
+    },
+    {
+      "Boolean": true,
+      "Name": "ToggleSound",
+      "ParentName": "ArrayList",
+      "id": 9
+    },
+    {
+      "Boolean": true,
+      "Name": "Suffix",
+      "ParentName": "ArrayList",
+      "id": 13
+    },
+    {
+      "Boolean": true,
+      "Name": "Backgound",
+      "ParentName": "ArrayList",
+      "id": 6
+    },
+    {
+      "Boolean": false,
+      "Name": "Glow",
+      "ParentName": "ArrayList",
+      "id": 66
+    },
+    {
+      "Red": 255,
+      "Green": 255,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "VegaColor1",
+      "ParentName": "ArrayList",
+      "id": 7
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 255,
+      "Name": "VegaColor2",
+      "ParentName": "ArrayList",
+      "id": 7
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 100,
+      "Name": "BackGroundColor",
+      "ParentName": "ArrayList",
+      "id": 7
+    },
+    {
+      "SelectedOption": "Minecraft",
+      "Name": "Font",
+      "ParentName": "ArrayList",
+      "id": 23
+    },
+    {
+      "Value": 0.0,
+      "Name": "PosX",
+      "ParentName": "ArrayList",
+      "id": 11
+    },
+    {
+      "Value": 0.0,
+      "Name": "PosY",
+      "ParentName": "ArrayList",
+      "id": 111
+    },
+    {
+      "Value": 0.0,
+      "Name": "PosX2",
+      "ParentName": "ArrayList",
+      "id": 1111
+    },
+    {
+      "Value": 0.0,
+      "Name": "PosY2",
+      "ParentName": "ArrayList",
+      "id": 11111
+    },
+    {
+      "Value": 0.0,
+      "Name": "XOffset",
+      "ParentName": "ArrayList",
+      "id": 4324239
+    },
+    {
+      "Value": 0.0,
+      "Name": "YOffset",
+      "ParentName": "ArrayList",
+      "id": 4324239
+    },
+    {
+      "SelectedOption": "Random",
+      "Name": "Sorting",
+      "ParentName": "ClickGui",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Default",
+      "Name": "Mode",
+      "ParentName": "ClickGui",
+      "id": 25
+    },
+    {
+      "Value": 1.0,
+      "Name": "Image",
+      "ParentName": "ClickGui",
+      "id": 44
+    },
+    {
+      "Value": 0.0,
+      "Name": "Explosion",
+      "ParentName": "AttackEffects",
+      "id": 1
+    },
+    {
+      "Value": 0.0,
+      "Name": "WaterSplash",
+      "ParentName": "AttackEffects",
+      "id": 2
+    },
+    {
+      "Value": 0.0,
+      "Name": "WaterWake",
+      "ParentName": "AttackEffects",
+      "id": 3
+    },
+    {
+      "Value": 0.0,
+      "Name": "WaterDrop",
+      "ParentName": "AttackEffects",
+      "id": 4
+    },
+    {
+      "Value": 0.0,
+      "Name": "SuspDepth",
+      "ParentName": "AttackEffects",
+      "id": 5
+    },
+    {
+      "Value": 0.0,
+      "Name": "Crit",
+      "ParentName": "AttackEffects",
+      "id": 6
+    },
+    {
+      "Value": 0.0,
+      "Name": "CtitMagic",
+      "ParentName": "AttackEffects",
+      "id": 7
+    },
+    {
+      "Value": 0.0,
+      "Name": "SmokeNormal",
+      "ParentName": "AttackEffects",
+      "id": 8
+    },
+    {
+      "Value": 0.0,
+      "Name": "SmokeLarge",
+      "ParentName": "AttackEffects",
+      "id": 9
+    },
+    {
+      "Value": 0.0,
+      "Name": "SpellInstant",
+      "ParentName": "AttackEffects",
+      "id": 10
+    },
+    {
+      "Value": 1.0,
+      "Name": "SpellMob",
+      "ParentName": "AttackEffects",
+      "id": 11
+    },
+    {
+      "Value": 0.0,
+      "Name": "SpellMAmbient",
+      "ParentName": "AttackEffects",
+      "id": 12
+    },
+    {
+      "Value": 0.0,
+      "Name": "SpellWitch",
+      "ParentName": "AttackEffects",
+      "id": 13
+    },
+    {
+      "Value": 0.0,
+      "Name": "DripWater",
+      "ParentName": "AttackEffects",
+      "id": 14
+    },
+    {
+      "Value": 0.0,
+      "Name": "DripLava",
+      "ParentName": "AttackEffects",
+      "id": 15
+    },
+    {
+      "Value": 0.0,
+      "Name": "VillagerAngry",
+      "ParentName": "AttackEffects",
+      "id": 16
+    },
+    {
+      "Value": 0.0,
+      "Name": "VillagerHappy",
+      "ParentName": "AttackEffects",
+      "id": 17
+    },
+    {
+      "Value": 0.0,
+      "Name": "Note",
+      "ParentName": "AttackEffects",
+      "id": 18
+    },
+    {
+      "Value": 0.0,
+      "Name": "Portal",
+      "ParentName": "AttackEffects",
+      "id": 19
+    },
+    {
+      "Value": 0.0,
+      "Name": "Flame",
+      "ParentName": "AttackEffects",
+      "id": 20
+    },
+    {
+      "Value": 0.0,
+      "Name": "Lava",
+      "ParentName": "AttackEffects",
+      "id": 21
+    },
+    {
+      "Value": 0.0,
+      "Name": "RedStone",
+      "ParentName": "AttackEffects",
+      "id": 22
+    },
+    {
+      "Value": 0.0,
+      "Name": "SnowShovel",
+      "ParentName": "AttackEffects",
+      "id": 23
+    },
+    {
+      "Value": 0.0,
+      "Name": "Slime",
+      "ParentName": "AttackEffects",
+      "id": 24
+    },
+    {
+      "Value": 0.0,
+      "Name": "Heart",
+      "ParentName": "AttackEffects",
+      "id": 25
+    },
+    {
+      "Value": 0.0,
+      "Name": "Barrier",
+      "ParentName": "AttackEffects",
+      "id": 26
+    },
+    {
+      "Value": 0.0,
+      "Name": "FireworkSpark",
+      "ParentName": "AttackEffects",
+      "id": 27
+    },
+    {
+      "Boolean": false,
+      "Name": "Box",
+      "ParentName": "ESP",
+      "id": 12
+    },
+    {
+      "Boolean": false,
+      "Name": "ESP2D",
+      "ParentName": "ESP",
+      "id": 14879
+    },
+    {
+      "Boolean": false,
+      "Name": "FakeCorner",
+      "ParentName": "ESP",
+      "id": 312
+    },
+    {
+      "Boolean": false,
+      "Name": "Fake2D",
+      "ParentName": "ESP",
+      "id": 122
+    },
+    {
+      "Boolean": false,
+      "Name": "Vanilla",
+      "ParentName": "ESP",
+      "id": 12218
+    },
+    {
+      "Boolean": false,
+      "Name": "Other2D",
+      "ParentName": "ESP",
+      "id": 1225
+    },
+    {
+      "Boolean": false,
+      "Name": "Hase",
+      "ParentName": "ESP",
+      "id": 1192
+    },
+    {
+      "Boolean": false,
+      "Name": "HealthBar",
+      "ParentName": "ESP",
+      "id": 1234
+    },
+    {
+      "Boolean": false,
+      "Name": "Custom",
+      "ParentName": "ESP",
+      "id": 17448
+    },
+    {
+      "Name": "Mode",
+      "ParentName": "ESP",
+      "id": 12488
+    },
+    {
+      "Boolean": false,
+      "Name": "Armor",
+      "ParentName": "ESP",
+      "id": 4717
+    },
+    {
+      "Boolean": false,
+      "Name": "Health",
+      "ParentName": "ESP",
+      "id": 17555
+    },
+    {
+      "Boolean": false,
+      "Name": "Name",
+      "ParentName": "ESP",
+      "id": 11111
+    },
+    {
+      "Boolean": false,
+      "Name": "Box",
+      "ParentName": "ESP",
+      "id": 123698
+    },
+    {
+      "Value": 0.5,
+      "Name": "BoxWidth",
+      "ParentName": "ESP",
+      "id": 12236
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 65,
+      "Name": "Color",
+      "ParentName": "ESP",
+      "id": 9617
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 65,
+      "Name": "Color",
+      "ParentName": "ESP",
+      "id": 4135
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "ESP",
+      "id": 11208
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "ESP",
+      "id": 2157
+    },
+    {
+      "Value": 80.0,
+      "Name": "RainbowAlpha",
+      "ParentName": "ESP",
+      "id": 7473
+    },
+    {
+      "Boolean": true,
+      "Name": "TeamColor",
+      "ParentName": "ESP",
+      "id": 13817
+    },
+    {
+      "Boolean": true,
+      "Name": "HitColor",
+      "ParentName": "ESP",
+      "id": 5259
+    },
+    {
+      "Red": 255,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 255,
+      "Name": "HitColor",
+      "ParentName": "ESP",
+      "id": 14104
+    },
+    {
+      "Boolean": true,
+      "Name": "Player",
+      "ParentName": "ESP",
+      "id": 1039
+    },
+    {
+      "Boolean": true,
+      "Name": "Mob",
+      "ParentName": "ESP",
+      "id": 14550
+    },
+    {
+      "Boolean": false,
+      "Name": "Animal",
+      "ParentName": "ESP",
+      "id": 9650
+    },
+    {
+      "Boolean": false,
+      "Name": "Invisible",
+      "ParentName": "ESP",
+      "id": 11541
+    },
+    {
+      "Value": 6.0,
+      "Name": "LineWidth",
+      "ParentName": "ESP",
+      "id": 9781
+    },
+    {
+      "Name": "Entities",
+      "ParentName": "ESP",
+      "id": 1678
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 65,
+      "Name": "Color",
+      "ParentName": "StorageESP",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Box",
+      "Name": "Mode",
+      "ParentName": "StorageESP",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "StorageESP",
+      "id": 11
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "StorageESP",
+      "id": 12
+    },
+    {
+      "Value": 80.0,
+      "Name": "RainbowAlpha",
+      "ParentName": "StorageESP",
+      "id": 13
+    },
+    {
+      "Value": 6.0,
+      "Name": "LineWidth",
+      "ParentName": "StorageESP",
+      "id": 1
+    },
+    {
+      "Value": 6.0,
+      "Name": "MaxDistance",
+      "ParentName": "StorageESP",
+      "id": 4
+    },
+    {
+      "SelectedOption": "1.7",
+      "Name": "Animation",
+      "ParentName": "BlockAnimation",
+      "id": 69
+    },
+    {
+      "Value": 0.0,
+      "Name": "Height",
+      "ParentName": "BlockAnimation",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "FakeBlock",
+      "ParentName": "BlockAnimation",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyAura",
+      "ParentName": "BlockAnimation",
+      "id": 5
+    },
+    {
+      "Value": 1.0,
+      "Name": "Speed",
+      "ParentName": "BlockAnimation",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "SkidSwing",
+      "ParentName": "BlockAnimation",
+      "id": 6
+    },
+    {
+      "Boolean": true,
+      "Name": "Time",
+      "ParentName": "Protector",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Custom",
+      "Name": "Mode",
+      "ParentName": "NameTags",
+      "id": 1
+    },
+    {
+      "SelectedOption": "OtherRainbow",
+      "Name": "ColorMode",
+      "ParentName": "NameTags",
+      "id": 235246
+    },
+    {
+      "Red": 255,
+      "Green": 255,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "CustomColor",
+      "ParentName": "NameTags",
+      "id": 21553
+    },
+    {
+      "Boolean": false,
+      "Name": "Background",
+      "ParentName": "NameTags",
+      "id": 2153
+    },
+    {
+      "Value": 1.2,
+      "Name": "Scale",
+      "ParentName": "NameTags",
+      "id": 2
+    },
+    {
+      "Value": 0.0,
+      "Name": "Height",
+      "ParentName": "NameTags",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "Armor",
+      "ParentName": "NameTags",
+      "id": 3
+    },
+    {
+      "SelectedOption": "Left",
+      "Name": "Side",
+      "ParentName": "HUD",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Basic",
+      "Name": "Mode",
+      "ParentName": "HUD",
+      "id": 4
+    },
+    {
+      "Value": 0.6,
+      "Name": "Size",
+      "ParentName": "HUD",
+      "id": 8
+    },
+    {
+      "Boolean": false,
+      "Name": "GugustusTime",
+      "ParentName": "HUD",
+      "id": 10
+    },
+    {
+      "Boolean": true,
+      "Name": "Hotbar",
+      "ParentName": "HUD",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "Armor",
+      "ParentName": "HUD",
+      "id": 7
+    },
+    {
+      "Boolean": true,
+      "Name": "TargetHud",
+      "ParentName": "HUD",
+      "id": 7
+    },
+    {
+      "SelectedOption": "Basic",
+      "Name": "TargetHud-Mode",
+      "ParentName": "HUD",
+      "id": 69420
+    },
+    {
+      "Boolean": true,
+      "Name": "BackGround",
+      "ParentName": "HUD",
+      "id": 2
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 100,
+      "Name": "BackGroundColor",
+      "ParentName": "HUD",
+      "id": 3
+    },
+    {
+      "Red": 255,
+      "Green": 255,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "HUD",
+      "id": 6
+    },
+    {
+      "Value": 0.0,
+      "Name": "Targethud X",
+      "ParentName": "HUD",
+      "id": 12312124
+    },
+    {
+      "Value": 0.0,
+      "Name": "Targethud Y",
+      "ParentName": "HUD",
+      "id": 12312123
+    },
+    {
+      "Boolean": true,
+      "Name": "BlockDisplay",
+      "ParentName": "HUD",
+      "id": 7
+    },
+    {
+      "SelectedOption": "Augustus",
+      "Name": "BlockDisplay-Mode",
+      "ParentName": "HUD",
+      "id": 69420
+    },
+    {
+      "Boolean": true,
+      "Name": "BlokDisplayBG",
+      "ParentName": "HUD",
+      "id": 2
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 100,
+      "Name": "BlokDisplayBGColor",
+      "ParentName": "HUD",
+      "id": 3
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 65,
+      "Name": "Color",
+      "ParentName": "Tracers",
+      "id": 2
+    },
+    {
+      "SelectedOption": "CrossHair",
+      "Name": "Mode",
+      "ParentName": "Tracers",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "StaticColor",
+      "ParentName": "Tracers",
+      "id": 9
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "Tracers",
+      "id": 11
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "Tracers",
+      "id": 12
+    },
+    {
+      "Boolean": true,
+      "Name": "Player",
+      "ParentName": "Tracers",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "Mob",
+      "ParentName": "Tracers",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "Animal",
+      "ParentName": "Tracers",
+      "id": 5
+    },
+    {
+      "Boolean": true,
+      "Name": "Invisible",
+      "ParentName": "Tracers",
+      "id": 6
+    },
+    {
+      "Value": 1.8,
+      "Name": "LineWidth",
+      "ParentName": "Tracers",
+      "id": 1
+    },
+    {
+      "Name": "Entities",
+      "ParentName": "Tracers",
+      "id": 8
+    },
+    {
+      "SelectedOption": "Vanilla",
+      "Name": "Mode",
+      "ParentName": "ItemESP",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "Remove",
+      "ParentName": "Scoreboard",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "Stick",
+      "ParentName": "Scoreboard",
+      "id": 4
+    },
+    {
+      "Value": 100.0,
+      "Name": "PositionX",
+      "ParentName": "Scoreboard",
+      "id": 2
+    },
+    {
+      "Value": 60.0,
+      "Name": "PositionY",
+      "ParentName": "Scoreboard",
+      "id": 3
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 65,
+      "Name": "Color",
+      "ParentName": "BlockESP",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "BlockESP",
+      "id": 11
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "BlockESP",
+      "id": 12
+    },
+    {
+      "Value": 80.0,
+      "Name": "RainbowAlpha",
+      "ParentName": "BlockESP",
+      "id": 13
+    },
+    {
+      "Value": 6.0,
+      "Name": "LineWidth",
+      "ParentName": "BlockESP",
+      "id": 1
+    },
+    {
+      "Value": 50.0,
+      "Name": "Distance",
+      "ParentName": "BlockESP",
+      "id": 3
+    },
+    {
+      "Value": 26.0,
+      "Name": "ID",
+      "ParentName": "BlockESP",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "FeetLine",
+      "ParentName": "Line",
+      "id": 0
+    },
+    {
+      "Red": 77,
+      "Green": 0,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "Line",
+      "id": 1
+    },
+    {
+      "Value": 2.0,
+      "Name": "LineWidth",
+      "ParentName": "Line",
+      "id": 2
+    },
+    {
+      "Value": 3000.0,
+      "Name": "LineTime",
+      "ParentName": "Line",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "AuraLine",
+      "ParentName": "Line",
+      "id": 4
+    },
+    {
+      "Red": 77,
+      "Green": 0,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "AuraColor",
+      "ParentName": "Line",
+      "id": 5
+    },
+    {
+      "Value": 2.0,
+      "Name": "AuraLineWidth",
+      "ParentName": "Line",
+      "id": 6
+    },
+    {
+      "Value": 3000.0,
+      "Name": "AuraLineTime",
+      "ParentName": "Line",
+      "id": 7
+    },
+    {
+      "Value": 1900.0,
+      "Name": "Time",
+      "ParentName": "Ambiance",
+      "id": 1
+    },
+    {
+      "Value": 0.0,
+      "Name": "TimeSpeed",
+      "ParentName": "Ambiance",
+      "id": 2
+    },
+    {
+      "Value": 0.0,
+      "Name": "Rain",
+      "ParentName": "Ambiance",
+      "id": 3
+    },
+    {
+      "Value": 0.0,
+      "Name": "Thunder",
+      "ParentName": "Ambiance",
+      "id": 4
+    },
+    {
+      "Red": 94,
+      "Green": 0,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "Crosshair",
+      "id": 4
+    },
+    {
+      "Value": 3.1,
+      "Name": "Length",
+      "ParentName": "Crosshair",
+      "id": 1
+    },
+    {
+      "Value": 0.6,
+      "Name": "Width",
+      "ParentName": "Crosshair",
+      "id": 2
+    },
+    {
+      "Value": 1.6,
+      "Name": "Margin",
+      "ParentName": "Crosshair",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "Dot",
+      "ParentName": "Crosshair",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "T-Style",
+      "ParentName": "Crosshair",
+      "id": 6
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "Crosshair",
+      "id": 7
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "Crosshair",
+      "id": 8
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "Trajectories",
+      "id": 1
+    },
+    {
+      "Value": 6.0,
+      "Name": "LineWidth",
+      "ParentName": "Trajectories",
+      "id": 2
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "Projectiles",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "CalculateColor",
+      "ParentName": "Projectiles",
+      "id": 1
+    },
+    {
+      "Value": 6.0,
+      "Name": "LineWidth",
+      "ParentName": "Projectiles",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "CustomColor",
+      "ParentName": "CustomGlint",
+      "id": 4
+    },
+    {
+      "Red": 128,
+      "Green": 64,
+      "Blue": 204,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "CustomGlint",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "Remove",
+      "ParentName": "CustomGlint",
+      "id": 2
+    },
+    {
+      "Value": 1.0,
+      "Name": "Speed",
+      "ParentName": "CustomGlint",
+      "id": 3
+    },
+    {
+      "Value": 0.13,
+      "Name": "X",
+      "ParentName": "CustomItemPos",
+      "id": 1
+    },
+    {
+      "Value": 0.13,
+      "Name": "Y",
+      "ParentName": "CustomItemPos",
+      "id": 2
+    },
+    {
+      "Value": 0.04,
+      "Name": "Z",
+      "ParentName": "CustomItemPos",
+      "id": 3
+    },
+    {
+      "Value": -0.27,
+      "Name": "BlockX",
+      "ParentName": "CustomItemPos",
+      "id": 5
+    },
+    {
+      "Value": -0.04,
+      "Name": "BlockY",
+      "ParentName": "CustomItemPos",
+      "id": 6
+    },
+    {
+      "Value": 0.0,
+      "Name": "BlockZ",
+      "ParentName": "CustomItemPos",
+      "id": 7
+    },
+    {
+      "Value": 0.2,
+      "Name": "Scale",
+      "ParentName": "CustomItemPos",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "AllDirection",
+      "ParentName": "Sprint",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Solid",
+      "Name": "Mode",
+      "ParentName": "Jesus",
+      "id": 2
+    },
+    {
+      "Value": 1.0,
+      "Name": "Speed",
+      "ParentName": "Jesus",
+      "id": 1
+    },
+    {
+      "Value": 0.6,
+      "Name": "Motion",
+      "ParentName": "Jesus",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyMove",
+      "ParentName": "Jesus",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "StartSlow",
+      "ParentName": "NoSlowDown",
+      "id": 4573
+    },
+    {
+      "Boolean": false,
+      "Name": "Slowdown",
+      "ParentName": "NoSlowDown",
+      "id": 7549
+    },
+    {
+      "Boolean": false,
+      "Name": "Sprint",
+      "ParentName": "NoSlowDown",
+      "id": 12423
+    },
+    {
+      "Boolean": false,
+      "Name": "Switch",
+      "ParentName": "NoSlowDown",
+      "id": 92
+    },
+    {
+      "Boolean": true,
+      "Name": "C17Switch",
+      "ParentName": "NoSlowDown",
+      "id": 6779
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Pre",
+      "ParentName": "NoSlowDown",
+      "id": 62
+    },
+    {
+      "Boolean": false,
+      "Name": "C0CPre",
+      "ParentName": "NoSlowDown",
+      "id": 98416
+    },
+    {
+      "Boolean": true,
+      "Name": "C08Post",
+      "ParentName": "NoSlowDown",
+      "id": 7825
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Update",
+      "ParentName": "NoSlowDown",
+      "id": 9511
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleasePre",
+      "ParentName": "NoSlowDown",
+      "id": 4001
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleasePost",
+      "ParentName": "NoSlowDown",
+      "id": 7284
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleaseUp",
+      "ParentName": "NoSlowDown",
+      "id": 824
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleasePre",
+      "ParentName": "NoSlowDown",
+      "id": 8740
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleasePost",
+      "ParentName": "NoSlowDown",
+      "id": 10106
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleaseUp",
+      "ParentName": "NoSlowDown",
+      "id": 6795
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropPre",
+      "ParentName": "NoSlowDown",
+      "id": 7568
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropPost",
+      "ParentName": "NoSlowDown",
+      "id": 14946
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropUp",
+      "ParentName": "NoSlowDown",
+      "id": 5812
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropPre",
+      "ParentName": "NoSlowDown",
+      "id": 11373
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropPost",
+      "ParentName": "NoSlowDown",
+      "id": 605
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropUp",
+      "ParentName": "NoSlowDown",
+      "id": 6368
+    },
+    {
+      "Boolean": false,
+      "Name": "Bug",
+      "ParentName": "NoSlowDown",
+      "id": 16163
+    },
+    {
+      "Boolean": false,
+      "Name": "Timer",
+      "ParentName": "NoSlowDown",
+      "id": 1065
+    },
+    {
+      "Boolean": false,
+      "Name": "Slowdown",
+      "ParentName": "NoSlowDown",
+      "id": 1198
+    },
+    {
+      "Boolean": false,
+      "Name": "Sprint",
+      "ParentName": "NoSlowDown",
+      "id": 7178
+    },
+    {
+      "Boolean": false,
+      "Name": "Switch",
+      "ParentName": "NoSlowDown",
+      "id": 876
+    },
+    {
+      "Boolean": true,
+      "Name": "C17Switch",
+      "ParentName": "NoSlowDown",
+      "id": 12536
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Pre",
+      "ParentName": "NoSlowDown",
+      "id": 7112
+    },
+    {
+      "Boolean": false,
+      "Name": "C0CPre",
+      "ParentName": "NoSlowDown",
+      "id": 298341
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Post",
+      "ParentName": "NoSlowDown",
+      "id": 3156
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Update",
+      "ParentName": "NoSlowDown",
+      "id": 7572
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleasePre",
+      "ParentName": "NoSlowDown",
+      "id": 3885
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleasePost",
+      "ParentName": "NoSlowDown",
+      "id": 10906
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleaseUp",
+      "ParentName": "NoSlowDown",
+      "id": 6718
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleasePre",
+      "ParentName": "NoSlowDown",
+      "id": 10053
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleasePost",
+      "ParentName": "NoSlowDown",
+      "id": 4082
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleaseUp",
+      "ParentName": "NoSlowDown",
+      "id": 13276
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropPre",
+      "ParentName": "NoSlowDown",
+      "id": 1318
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropPost",
+      "ParentName": "NoSlowDown",
+      "id": 12029
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropUp",
+      "ParentName": "NoSlowDown",
+      "id": 3993
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropPre",
+      "ParentName": "NoSlowDown",
+      "id": 6380
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropPost",
+      "ParentName": "NoSlowDown",
+      "id": 81
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropUp",
+      "ParentName": "NoSlowDown",
+      "id": 11414
+    },
+    {
+      "Boolean": false,
+      "Name": "Timer",
+      "ParentName": "NoSlowDown",
+      "id": 11517
+    },
+    {
+      "Boolean": false,
+      "Name": "Slowdown",
+      "ParentName": "NoSlowDown",
+      "id": 4293
+    },
+    {
+      "Boolean": false,
+      "Name": "Sprint",
+      "ParentName": "NoSlowDown",
+      "id": 6750
+    },
+    {
+      "Boolean": false,
+      "Name": "Switch",
+      "ParentName": "NoSlowDown",
+      "id": 4973
+    },
+    {
+      "Boolean": false,
+      "Name": "C17Switch",
+      "ParentName": "NoSlowDown",
+      "id": 233
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Pre",
+      "ParentName": "NoSlowDown",
+      "id": 9841
+    },
+    {
+      "Boolean": false,
+      "Name": "C0CPre",
+      "ParentName": "NoSlowDown",
+      "id": 96841
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Post",
+      "ParentName": "NoSlowDown",
+      "id": 15159
+    },
+    {
+      "Boolean": false,
+      "Name": "C08Update",
+      "ParentName": "NoSlowDown",
+      "id": 2151
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleasePre",
+      "ParentName": "NoSlowDown",
+      "id": 10787
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleasePost",
+      "ParentName": "NoSlowDown",
+      "id": 1707
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NReleaseUp",
+      "ParentName": "NoSlowDown",
+      "id": 4528
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleasePre",
+      "ParentName": "NoSlowDown",
+      "id": 5308
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleasePost",
+      "ParentName": "NoSlowDown",
+      "id": 1176
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BReleaseUp",
+      "ParentName": "NoSlowDown",
+      "id": 15579
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropPre",
+      "ParentName": "NoSlowDown",
+      "id": 12508
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropPost",
+      "ParentName": "NoSlowDown",
+      "id": 7954
+    },
+    {
+      "Boolean": false,
+      "Name": "C07NDropUp",
+      "ParentName": "NoSlowDown",
+      "id": 7461
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropPre",
+      "ParentName": "NoSlowDown",
+      "id": 15036
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropPost",
+      "ParentName": "NoSlowDown",
+      "id": 6670
+    },
+    {
+      "Boolean": false,
+      "Name": "C07BDropUp",
+      "ParentName": "NoSlowDown",
+      "id": 11671
+    },
+    {
+      "Boolean": false,
+      "Name": "Bug",
+      "ParentName": "NoSlowDown",
+      "id": 13473
+    },
+    {
+      "Boolean": false,
+      "Name": "Timer",
+      "ParentName": "NoSlowDown",
+      "id": 13926
+    },
+    {
+      "Value": 0.2,
+      "Name": "SwordForward",
+      "ParentName": "NoSlowDown",
+      "id": 9818
+    },
+    {
+      "Value": 0.2,
+      "Name": "SwordStrafe",
+      "ParentName": "NoSlowDown",
+      "id": 13222
+    },
+    {
+      "Value": 0.2,
+      "Name": "BowForward",
+      "ParentName": "NoSlowDown",
+      "id": 1359
+    },
+    {
+      "Value": 0.2,
+      "Name": "BowStrafe",
+      "ParentName": "NoSlowDown",
+      "id": 8732
+    },
+    {
+      "Value": 0.2,
+      "Name": "RestForward",
+      "ParentName": "NoSlowDown",
+      "id": 5943
+    },
+    {
+      "Value": 0.2,
+      "Name": "RestStrafe",
+      "ParentName": "NoSlowDown",
+      "id": 15474
+    },
+    {
+      "Value": 0.2,
+      "Name": "TimerSword",
+      "ParentName": "NoSlowDown",
+      "id": 13771
+    },
+    {
+      "Value": 0.2,
+      "Name": "TimerBow",
+      "ParentName": "NoSlowDown",
+      "id": 13722
+    },
+    {
+      "Value": 0.2,
+      "Name": "TimerRest",
+      "ParentName": "NoSlowDown",
+      "id": 2207
+    },
+    {
+      "Boolean": true,
+      "Name": "LegitBug",
+      "ParentName": "NoSlowDown",
+      "id": 1294
+    },
+    {
+      "Boolean": true,
+      "Name": "LBugNoPotions",
+      "ParentName": "NoSlowDown",
+      "id": 14772
+    },
+    {
+      "Boolean": true,
+      "Name": "LBugNoSingleItem",
+      "ParentName": "NoSlowDown",
+      "id": 1733
+    },
+    {
+      "Boolean": true,
+      "Name": "LastUsingC07ND",
+      "ParentName": "NoSlowDown",
+      "id": 12733
+    },
+    {
+      "Name": "Sword",
+      "ParentName": "NoSlowDown",
+      "id": 25
+    },
+    {
+      "Name": "Bow",
+      "ParentName": "NoSlowDown",
+      "id": 26
+    },
+    {
+      "Name": "Rest",
+      "ParentName": "NoSlowDown",
+      "id": 27432
+    },
+    {
+      "Boolean": true,
+      "Name": "FlagDetect",
+      "ParentName": "NoSlowDown",
+      "id": 11890
+    },
+    {
+      "Boolean": false,
+      "Name": "FlagDebug",
+      "ParentName": "NoSlowDown",
+      "id": 2889
+    },
+    {
+      "SelectedOption": "GroundStrafe",
+      "Name": "Mode",
+      "ParentName": "Speed",
+      "id": 1
+    },
+    {
+      "Value": 1.0,
+      "Name": "Speed",
+      "ParentName": "Speed",
+      "id": 2
+    },
+    {
+      "Value": 0.2,
+      "Name": "Height",
+      "ParentName": "Speed",
+      "id": 3
+    },
+    {
+      "Value": 1.0,
+      "Name": "DMGSpeed",
+      "ParentName": "Speed",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "DamageBoost",
+      "ParentName": "Speed",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "Strafe",
+      "ParentName": "Speed",
+      "id": 6
+    },
+    {
+      "Value": 0.87,
+      "Name": "Time",
+      "ParentName": "Timer",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Normal",
+      "Name": "Mode",
+      "ParentName": "Strafe",
+      "id": 0
+    },
+    {
+      "Boolean": false,
+      "Name": "WhileKB",
+      "ParentName": "Strafe",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyOnGround",
+      "ParentName": "Strafe",
+      "id": 2
+    },
+    {
+      "Value": 0.0,
+      "Name": "AutoDisable",
+      "ParentName": "Blink",
+      "id": 2
+    },
+    {
+      "Value": 0.0,
+      "Name": "Pulse",
+      "ParentName": "Blink",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "NoAura",
+      "ParentName": "Blink",
+      "id": 137248
+    },
+    {
+      "Boolean": false,
+      "Name": "FakePlayer",
+      "ParentName": "Blink",
+      "id": 23627
+    },
+    {
+      "SelectedOption": "OnlyMovement",
+      "Name": "Mode",
+      "ParentName": "Blink",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "Blink",
+      "id": 123
+    },
+    {
+      "Boolean": false,
+      "Name": "GrimFly",
+      "ParentName": "TestModule",
+      "id": 69420420
+    },
+    {
+      "Boolean": false,
+      "Name": "FlyPredict",
+      "ParentName": "TestModule",
+      "id": 208736
+    },
+    {
+      "Red": 21,
+      "Green": 121,
+      "Blue": 230,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "TestModule",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "Blur",
+      "ParentName": "TestModule",
+      "id": 1337
+    },
+    {
+      "SelectedOption": "Vanilla",
+      "Name": "Mode",
+      "ParentName": "Fly",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoJump",
+      "ParentName": "Fly",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "OnGroundPacket",
+      "ParentName": "Fly",
+      "id": 5
+    },
+    {
+      "Value": 1.0,
+      "Name": "Speed",
+      "ParentName": "Fly",
+      "id": 3
+    },
+    {
+      "Value": 1.0,
+      "Name": "Speed",
+      "ParentName": "Fly",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "Fly",
+      "id": 123
+    },
+    {
+      "Value": 15.0,
+      "Name": "MaxDistance",
+      "ParentName": "BugUp",
+      "id": 2
+    },
+    {
+      "SelectedOption": "OnGround",
+      "Name": "Mode",
+      "ParentName": "BugUp",
+      "id": 1
+    },
+    {
+      "Value": 2.5,
+      "Name": "Radius",
+      "ParentName": "TargetStrafe",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "KillAuraTarget",
+      "ParentName": "TargetStrafe",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoStrafe",
+      "ParentName": "TargetStrafe",
+      "id": 3
+    },
+    {
+      "SelectedOption": "Vulcan",
+      "Name": "Mode",
+      "ParentName": "FastLadder",
+      "id": 215
+    },
+    {
+      "Value": 0.4,
+      "Name": "MotionY",
+      "ParentName": "FastLadder",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "StopOnEnd",
+      "ParentName": "FastLadder",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Jump",
+      "Name": "Mode",
+      "ParentName": "Spider",
+      "id": 4
+    },
+    {
+      "Value": -0.2,
+      "Name": "JumpMotion",
+      "ParentName": "Spider",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "CustomMotion",
+      "ParentName": "Spider",
+      "id": 5
+    },
+    {
+      "Value": 0.3,
+      "Name": "Motion",
+      "ParentName": "Spider",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "GroundPacket",
+      "ParentName": "Spider",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Intave",
+      "Name": "Mode",
+      "ParentName": "NoWeb",
+      "id": 1
+    },
+    {
+      "Value": 1.0,
+      "Name": "Height",
+      "ParentName": "Step",
+      "id": 2
+    },
+    {
+      "Value": 400.0,
+      "Name": "Delay",
+      "ParentName": "Step",
+      "id": 3
+    },
+    {
+      "Value": 0.3,
+      "Name": "Timer",
+      "ParentName": "Step",
+      "id": 4
+    },
+    {
+      "SelectedOption": "Vanilla",
+      "Name": "Modes",
+      "ParentName": "Step",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Vanilla",
+      "Name": "Mode",
+      "ParentName": "LongJump",
+      "id": 6932235
+    },
+    {
+      "Value": 3.4,
+      "Name": "Speed",
+      "ParentName": "LongJump",
+      "id": 44
+    },
+    {
+      "Boolean": true,
+      "Name": "InAir",
+      "ParentName": "SafeWalk",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "Minemen",
+      "ParentName": "SafeWalk",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Legit",
+      "Name": "Mode",
+      "ParentName": "NoFall",
+      "id": 1
+    },
+    {
+      "Value": 2.0,
+      "Name": "MinFallDist",
+      "ParentName": "NoFall",
+      "id": 2
+    },
+    {
+      "Value": 6.0,
+      "Name": "MinFallDist",
+      "ParentName": "NoFall",
+      "id": 3
+    },
+    {
+      "Value": 8.0,
+      "Name": "AimRange",
+      "ParentName": "NoFall",
+      "id": 7
+    },
+    {
+      "Value": 180.0,
+      "Name": "YawSpeed",
+      "ParentName": "NoFall",
+      "id": 5
+    },
+    {
+      "Value": 180.0,
+      "Name": "PitchSpeed",
+      "ParentName": "NoFall",
+      "id": 6
+    },
+    {
+      "Value": 110.0,
+      "Name": "Delay",
+      "ParentName": "NoFall",
+      "id": 8
+    },
+    {
+      "SelectedOption": "OpenInv",
+      "Name": "Mode",
+      "ParentName": "AutoArmor",
+      "id": 13915
+    },
+    {
+      "Boolean": false,
+      "Name": "NoMove",
+      "ParentName": "AutoArmor",
+      "id": 12337
+    },
+    {
+      "Boolean": false,
+      "Name": "InteractCheck",
+      "ParentName": "AutoArmor",
+      "id": 1705
+    },
+    {
+      "Boolean": false,
+      "Name": "HytBetterArmor",
+      "ParentName": "AutoArmor",
+      "id": 1145
+    },
+    {
+      "Value": 200.0,
+      "Name": "StartDelay",
+      "ParentName": "AutoArmor",
+      "id": 15450
+    },
+    {
+      "Value": 90.0,
+      "Name": "Delay",
+      "ParentName": "AutoArmor",
+      "id": 9490
+    },
+    {
+      "Boolean": false,
+      "Name": "Hotbar",
+      "ParentName": "AutoArmor",
+      "id": 12284
+    },
+    {
+      "Boolean": false,
+      "Name": "GommeQSG",
+      "ParentName": "AutoArmor",
+      "id": 4914
+    },
+    {
+      "Value": 200.0,
+      "Name": "HStartDelay",
+      "ParentName": "AutoArmor",
+      "id": 5331
+    },
+    {
+      "Value": 100.0,
+      "Name": "HotbarDelay",
+      "ParentName": "AutoArmor",
+      "id": 2375
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "AutoArmor",
+      "id": 971
+    },
+    {
+      "SelectedOption": "OpenInv",
+      "Name": "Mode",
+      "ParentName": "InvCleaner",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "NoMove",
+      "ParentName": "InvCleaner",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "InteractCheck",
+      "ParentName": "InvCleaner",
+      "id": 6
+    },
+    {
+      "Value": 100.0,
+      "Name": "Delay",
+      "ParentName": "InvCleaner",
+      "id": 2
+    },
+    {
+      "Value": 100.0,
+      "Name": "StartDelay",
+      "ParentName": "InvCleaner",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "Sort",
+      "ParentName": "InvCleaner",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "Sand",
+      "ParentName": "InvCleaner",
+      "id": 124
+    },
+    {
+      "Boolean": false,
+      "Name": "Gravel",
+      "ParentName": "InvCleaner",
+      "id": 124
+    },
+    {
+      "Boolean": false,
+      "Name": "SoulSand",
+      "ParentName": "InvCleaner",
+      "id": 124
+    },
+    {
+      "Boolean": false,
+      "Name": "TNT",
+      "ParentName": "InvCleaner",
+      "id": 124
+    },
+    {
+      "Boolean": false,
+      "Name": "Cobweb",
+      "ParentName": "InvCleaner",
+      "id": 124
+    },
+    {
+      "Boolean": false,
+      "Name": "Rails",
+      "ParentName": "InvCleaner",
+      "id": 124
+    },
+    {
+      "Name": "BlacklistedBlocks",
+      "ParentName": "InvCleaner",
+      "id": 12415
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "InvCleaner",
+      "id": 123
+    },
+    {
+      "SelectedOption": "Update",
+      "Name": "Steal Item Timing",
+      "ParentName": "ChestStealer",
+      "id": 488
+    },
+    {
+      "Boolean": true,
+      "Name": "PreStealer",
+      "ParentName": "ChestStealer",
+      "id": 13347
+    },
+    {
+      "Boolean": false,
+      "Name": "PostStealer",
+      "ParentName": "ChestStealer",
+      "id": 7794
+    },
+    {
+      "Boolean": true,
+      "Name": "Chest",
+      "ParentName": "ChestStealer",
+      "id": 15509
+    },
+    {
+      "Boolean": true,
+      "Name": "Furnace",
+      "ParentName": "ChestStealer",
+      "id": 10216
+    },
+    {
+      "Boolean": true,
+      "Name": "BrewingStand",
+      "ParentName": "ChestStealer",
+      "id": 15818
+    },
+    {
+      "Value": 100.0,
+      "Name": "StartDelay",
+      "ParentName": "ChestStealer",
+      "id": 488
+    },
+    {
+      "Value": 100.0,
+      "Name": "StealDelay",
+      "ParentName": "ChestStealer",
+      "id": 3957
+    },
+    {
+      "Boolean": true,
+      "Name": "SmartStealer",
+      "ParentName": "ChestStealer",
+      "id": 168
+    },
+    {
+      "Boolean": false,
+      "Name": "RandomStealer",
+      "ParentName": "ChestStealer",
+      "id": 141
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoCloseChest",
+      "ParentName": "ChestStealer",
+      "id": 142
+    },
+    {
+      "SelectedOption": "Packet",
+      "Name": "Steal Item Mode",
+      "ParentName": "ChestStealer",
+      "id": 117
+    },
+    {
+      "Boolean": true,
+      "Name": "DisabledOnWorld",
+      "ParentName": "ChestStealer",
+      "id": 118
+    },
+    {
+      "SelectedOption": "Xenza",
+      "Name": "Mode",
+      "ParentName": "Notifications",
+      "id": 1
+    },
+    {
+      "SelectedOption": "Only Tools",
+      "Name": "Mode",
+      "ParentName": "AutoTool",
+      "id": 1
+    },
+    {
+      "Value": 500.0,
+      "Name": "StartDelay",
+      "ParentName": "FakeLag",
+      "id": 1
+    },
+    {
+      "Value": 10.0,
+      "Name": "LagPackets",
+      "ParentName": "FakeLag",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "OnlyMove",
+      "ParentName": "FakeLag",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "Combat",
+      "ParentName": "FakeLag",
+      "id": 4
+    },
+    {
+      "SelectedOption": "Vulcan",
+      "Name": "Mode",
+      "ParentName": "Teleport",
+      "id": 0
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoDisable",
+      "ParentName": "Teleport",
+      "id": 1
+    },
+    {
+      "Value": 20.0,
+      "Name": "Health",
+      "ParentName": "Regen",
+      "id": 2
+    },
+    {
+      "Value": 5.0,
+      "Name": "MinHunger",
+      "ParentName": "Regen",
+      "id": 1
+    },
+    {
+      "Value": 100.0,
+      "Name": "Packets",
+      "ParentName": "Regen",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "GroundCheck",
+      "ParentName": "Regen",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "Instant",
+      "ParentName": "FastBreak",
+      "id": 1
+    },
+    {
+      "Value": 1.18,
+      "Name": "Multiplier",
+      "ParentName": "FastBreak",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Bed",
+      "Name": "Block",
+      "ParentName": "Breaker",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Break",
+      "Name": "Action",
+      "ParentName": "Breaker",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "ThroughWall",
+      "ParentName": "Breaker",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "Instant",
+      "ParentName": "Breaker",
+      "id": 10
+    },
+    {
+      "Boolean": true,
+      "Name": "MoveFix",
+      "ParentName": "Breaker",
+      "id": 9
+    },
+    {
+      "Boolean": true,
+      "Name": "FriendMyBlock",
+      "ParentName": "Breaker",
+      "id": 11
+    },
+    {
+      "Value": 26.0,
+      "Name": "CustomID",
+      "ParentName": "Breaker",
+      "id": 4
+    },
+    {
+      "Value": 180.0,
+      "Name": "YawSpeed",
+      "ParentName": "Breaker",
+      "id": 5
+    },
+    {
+      "Value": 180.0,
+      "Name": "PitchSpeed",
+      "ParentName": "Breaker",
+      "id": 6
+    },
+    {
+      "Value": 500.0,
+      "Name": "Delay",
+      "ParentName": "Breaker",
+      "id": 7
+    },
+    {
+      "Value": 4.5,
+      "Name": "Range",
+      "ParentName": "Breaker",
+      "id": 8
+    },
+    {
+      "Value": 70.0,
+      "Name": "Delay",
+      "ParentName": "FastPlace",
+      "id": 1
+    },
+    {
+      "Value": 60.0,
+      "Name": "YawSpeed",
+      "ParentName": "Scaffold",
+      "id": 2
+    },
+    {
+      "Value": 60.0,
+      "Name": "PitchSpeed",
+      "ParentName": "Scaffold",
+      "id": 3
+    },
+    {
+      "Value": 0.0,
+      "Name": "Expand",
+      "ParentName": "Scaffold",
+      "id": 136
+    },
+    {
+      "Boolean": false,
+      "Name": "Snap",
+      "ParentName": "Scaffold",
+      "id": 52789782
+    },
+    {
+      "Boolean": false,
+      "Name": "ResetRotation",
+      "ParentName": "Scaffold",
+      "id": 52789782
+    },
+    {
+      "Boolean": false,
+      "Name": "NoDynamicFov",
+      "ParentName": "Scaffold",
+      "id": 2643
+    },
+    {
+      "Boolean": true,
+      "Name": "RayCast",
+      "ParentName": "Scaffold",
+      "id": 6
+    },
+    {
+      "Boolean": false,
+      "Name": "PlayerYaw",
+      "ParentName": "Scaffold",
+      "id": 9
+    },
+    {
+      "Boolean": true,
+      "Name": "BlockSafe",
+      "ParentName": "Scaffold",
+      "id": 25
+    },
+    {
+      "Boolean": false,
+      "Name": "MoonWalk",
+      "ParentName": "Scaffold",
+      "id": 21
+    },
+    {
+      "Boolean": false,
+      "Name": "GodBridge",
+      "ParentName": "Scaffold",
+      "id": 6234
+    },
+    {
+      "Boolean": false,
+      "Name": "Telly(Test)",
+      "ParentName": "Scaffold",
+      "id": 534789
+    },
+    {
+      "Boolean": false,
+      "Name": "LatestRotate",
+      "ParentName": "Scaffold",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "LatestPlace",
+      "ParentName": "Scaffold",
+      "id": 24
+    },
+    {
+      "Boolean": false,
+      "Name": "Predict",
+      "ParentName": "Scaffold",
+      "id": 9
+    },
+    {
+      "Value": 1.0,
+      "Name": "Backup",
+      "ParentName": "Scaffold",
+      "id": 8
+    },
+    {
+      "Boolean": true,
+      "Name": "AdStrafe",
+      "ParentName": "Scaffold",
+      "id": 13
+    },
+    {
+      "Boolean": true,
+      "Name": "AdStrafeLegit",
+      "ParentName": "Scaffold",
+      "id": 19
+    },
+    {
+      "Boolean": false,
+      "Name": "Sprint",
+      "ParentName": "Scaffold",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "MoveFix",
+      "ParentName": "Scaffold",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "FlyTest",
+      "ParentName": "Scaffold",
+      "id": 42069
+    },
+    {
+      "Boolean": false,
+      "Name": "SpamClick",
+      "ParentName": "Scaffold",
+      "id": 20
+    },
+    {
+      "Boolean": false,
+      "Name": "RightClickMouse",
+      "ParentName": "Scaffold",
+      "id": 854930
+    },
+    {
+      "Value": 0.0,
+      "Name": "ClickDelay",
+      "ParentName": "Scaffold",
+      "id": 22
+    },
+    {
+      "Boolean": false,
+      "Name": "IntaveHit",
+      "ParentName": "Scaffold",
+      "id": 23
+    },
+    {
+      "Boolean": true,
+      "Name": "Rotate",
+      "ParentName": "Scaffold",
+      "id": 10
+    },
+    {
+      "Boolean": true,
+      "Name": "CorrectSide",
+      "ParentName": "Scaffold",
+      "id": 12
+    },
+    {
+      "Boolean": false,
+      "Name": "SameY",
+      "ParentName": "Scaffold",
+      "id": 18
+    },
+    {
+      "Boolean": false,
+      "Name": "AutoJump",
+      "ParentName": "Scaffold",
+      "id": 18
+    },
+    {
+      "Boolean": true,
+      "Name": "ESP",
+      "ParentName": "Scaffold",
+      "id": 26
+    },
+    {
+      "SelectedOption": "None",
+      "Name": "TowerMode",
+      "ParentName": "Scaffold",
+      "id": 1234
+    },
+    {
+      "SelectedOption": "Normal",
+      "Name": "RotationMode",
+      "ParentName": "Scaffold",
+      "id": 45645445
+    },
+    {
+      "Boolean": false,
+      "Name": "TowerMove",
+      "ParentName": "Scaffold",
+      "id": 25
+    },
+    {
+      "Boolean": false,
+      "Name": "NoSwing",
+      "ParentName": "Scaffold",
+      "id": 25
+    },
+    {
+      "Boolean": true,
+      "Name": "SafeWalk",
+      "ParentName": "Scaffold",
+      "id": 7622
+    },
+    {
+      "Boolean": false,
+      "Name": "StartSneak",
+      "ParentName": "Scaffold",
+      "id": 29
+    },
+    {
+      "Boolean": false,
+      "Name": "Sneak",
+      "ParentName": "Scaffold",
+      "id": 13
+    },
+    {
+      "Boolean": false,
+      "Name": "SneakOnPlace",
+      "ParentName": "Scaffold",
+      "id": 17
+    },
+    {
+      "Value": 1.0,
+      "Name": "SneakTicks",
+      "ParentName": "Scaffold",
+      "id": 27
+    },
+    {
+      "Value": 1.0,
+      "Name": "SneakBlocksF",
+      "ParentName": "Scaffold",
+      "id": 28
+    },
+    {
+      "Value": 1.0,
+      "Name": "SneakBlocksD",
+      "ParentName": "Scaffold",
+      "id": 31
+    },
+    {
+      "Boolean": true,
+      "Name": "SneakDelay",
+      "ParentName": "Scaffold",
+      "id": 30
+    },
+    {
+      "Value": 1000.0,
+      "Name": "SneakDelay",
+      "ParentName": "Scaffold",
+      "id": 16
+    },
+    {
+      "Boolean": false,
+      "Name": "SneakWhenSwitchItem",
+      "ParentName": "Scaffold",
+      "id": 290
+    },
+    {
+      "Value": 1000.0,
+      "Name": "SneakSwitchItemDelay",
+      "ParentName": "Scaffold",
+      "id": 325431
+    },
+    {
+      "SelectedOption": "Spoof",
+      "Name": "SilentMode",
+      "ParentName": "Scaffold",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "Scaffold",
+      "id": 123
+    },
+    {
+      "SelectedOption": "RickRoll",
+      "Name": "EnumValue",
+      "ParentName": "Spammer",
+      "id": 1837699
+    },
+    {
+      "Value": 3.0,
+      "Name": "Delay",
+      "ParentName": "Spammer",
+      "id": 298637
+    },
+    {
+      "Boolean": false,
+      "Name": "Bipas",
+      "ParentName": "Spammer",
+      "id": 9382
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "Spammer",
+      "id": 123
+    },
+    {
+      "Boolean": true,
+      "Name": "AutoUnfriend",
+      "ParentName": "MidClick",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "PingSpoof",
+      "ParentName": "Disabler",
+      "id": 0
+    },
+    {
+      "Boolean": false,
+      "Name": "RoyalPixels",
+      "ParentName": "Disabler",
+      "id": 8
+    },
+    {
+      "Boolean": false,
+      "Name": "MinemenStrafe",
+      "ParentName": "Disabler",
+      "id": 9
+    },
+    {
+      "Boolean": false,
+      "Name": "UniversoCraft",
+      "ParentName": "Disabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "Spectate",
+      "ParentName": "Disabler",
+      "id": 0
+    },
+    {
+      "Boolean": false,
+      "Name": "C00PacketKeepAlive",
+      "ParentName": "Disabler",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "C01PacketPing",
+      "ParentName": "Disabler",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "C0BPacketEntityAction",
+      "ParentName": "Disabler",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "C13PacketPlayerAbilities",
+      "ParentName": "Disabler",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "C0FPacketConfirmTransaction",
+      "ParentName": "Disabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "NCPTimerSemi",
+      "ParentName": "Disabler",
+      "id": 132
+    },
+    {
+      "Boolean": false,
+      "Name": "Vulcan OmniSprint",
+      "ParentName": "Disabler",
+      "id": 200
+    },
+    {
+      "Boolean": false,
+      "Name": "Vulcan AutoClicker",
+      "ParentName": "Disabler",
+      "id": 201
+    },
+    {
+      "Boolean": false,
+      "Name": "Vulcan StrafeJump",
+      "ParentName": "Disabler",
+      "id": 202
+    },
+    {
+      "Boolean": false,
+      "Name": "Vulcan Scaffold",
+      "ParentName": "Disabler",
+      "id": 203
+    },
+    {
+      "Boolean": false,
+      "Name": "HAC",
+      "ParentName": "Disabler",
+      "id": 696969
+    },
+    {
+      "Boolean": false,
+      "Name": "NoSprint",
+      "ParentName": "Disabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "BLC-Spoof",
+      "ParentName": "Disabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "AAC5",
+      "ParentName": "Disabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "NoFlag",
+      "ParentName": "Disabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "Debug",
+      "ParentName": "Disabler",
+      "id": 1536
+    },
+    {
+      "Value": 1000.0,
+      "Name": "Delay",
+      "ParentName": "Disabler",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "DisableOnWorld",
+      "ParentName": "Disabler",
+      "id": 123
+    },
+    {
+      "Boolean": true,
+      "Name": "CancelSound",
+      "ParentName": "AutoPlay",
+      "id": 1
+    },
+    {
+      "SelectedOption": "MinemenRanked",
+      "Name": "Mode",
+      "ParentName": "AutoPlay",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Sumo",
+      "Name": "Gamemode",
+      "ParentName": "AutoPlay",
+      "id": 3
+    },
+    {
+      "SelectedOption": "Spin",
+      "Name": "Mode",
+      "ParentName": "AntiAim",
+      "id": 613473
+    },
+    {
+      "Boolean": false,
+      "Name": "MoveFix",
+      "ParentName": "AntiAim",
+      "id": 1
+    },
+    {
+      "Value": 50.0,
+      "Name": "Speed",
+      "ParentName": "AntiAim",
+      "id": 51644
+    },
+    {
+      "Boolean": true,
+      "Name": "Click",
+      "ParentName": "AntiAim",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "Chest",
+      "ParentName": "AntiAim",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "Crafter",
+      "ParentName": "AntiAim",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "Furnace",
+      "ParentName": "AntiAim",
+      "id": 6
+    },
+    {
+      "Name": "StopOn",
+      "ParentName": "AntiAim",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "MouseDelayFix",
+      "ParentName": "Fixes",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "HitDelayFix",
+      "ParentName": "Fixes",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "MemoryFix",
+      "ParentName": "Fixes",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "IsInRound",
+      "ParentName": "StaffDetector",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "Blur",
+      "ParentName": "Shaders",
+      "id": 123
+    },
+    {
+      "Value": 2.0,
+      "Name": "Blur Iterations",
+      "ParentName": "Shaders",
+      "id": 13612
+    },
+    {
+      "Value": 3.0,
+      "Name": "Blur Offset",
+      "ParentName": "Shaders",
+      "id": 136
+    },
+    {
+      "Boolean": false,
+      "Name": "Bloom",
+      "ParentName": "Shaders",
+      "id": 123
+    },
+    {
+      "Value": 3.0,
+      "Name": "Bloom Iterations",
+      "ParentName": "Shaders",
+      "id": 135627
+    },
+    {
+      "Value": 1.0,
+      "Name": "Bloom Offset",
+      "ParentName": "Shaders",
+      "id": 16731
+    },
+    {
+      "SelectedOption": "Raven",
+      "Name": "Mode",
+      "ParentName": "TargetESP",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "Player",
+      "ParentName": "TargetESP",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "Mob",
+      "ParentName": "TargetESP",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "Animal",
+      "ParentName": "TargetESP",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "Invisible",
+      "ParentName": "TargetESP",
+      "id": 5
+    },
+    {
+      "Value": 100.0,
+      "Name": "NormalRed",
+      "ParentName": "TargetESP",
+      "id": 6
+    },
+    {
+      "Value": 100.0,
+      "Name": "NormalGreen",
+      "ParentName": "TargetESP",
+      "id": 7
+    },
+    {
+      "Value": 190.0,
+      "Name": "NormalBlue",
+      "ParentName": "TargetESP",
+      "id": 8
+    },
+    {
+      "Value": 100.0,
+      "Name": "NormalAlpha",
+      "ParentName": "TargetESP",
+      "id": 9
+    },
+    {
+      "Value": 255.0,
+      "Name": "HitRed",
+      "ParentName": "TargetESP",
+      "id": 10
+    },
+    {
+      "Value": 0.0,
+      "Name": "HitGreen",
+      "ParentName": "TargetESP",
+      "id": 11
+    },
+    {
+      "Value": 0.0,
+      "Name": "HitBlue",
+      "ParentName": "TargetESP",
+      "id": 12
+    },
+    {
+      "Value": 100.0,
+      "Name": "HitAlpha",
+      "ParentName": "TargetESP",
+      "id": 13
+    },
+    {
+      "Value": 255.0,
+      "Name": "JelloRed",
+      "ParentName": "TargetESP",
+      "id": 14
+    },
+    {
+      "Value": 255.0,
+      "Name": "JelloGreen",
+      "ParentName": "TargetESP",
+      "id": 15
+    },
+    {
+      "Value": 255.0,
+      "Name": "JelloBlue",
+      "ParentName": "TargetESP",
+      "id": 16
+    },
+    {
+      "Value": 128.0,
+      "Name": "JelloAlpha",
+      "ParentName": "TargetESP",
+      "id": 17
+    },
+    {
+      "Boolean": false,
+      "Name": "Rainbow",
+      "ParentName": "TargetESP",
+      "id": 18
+    },
+    {
+      "Value": 55.0,
+      "Name": "RainbowSpeed",
+      "ParentName": "TargetESP",
+      "id": 19
+    },
+    {
+      "Value": 80.0,
+      "Name": "RainbowAlpha",
+      "ParentName": "TargetESP",
+      "id": 20
+    },
+    {
+      "Value": 3.0,
+      "Name": "LineWidth",
+      "ParentName": "TargetESP",
+      "id": 21
+    },
+    {
+      "Boolean": false,
+      "Name": "ManualHit",
+      "ParentName": "TargetESP",
+      "id": 22
+    },
+    {
+      "Boolean": false,
+      "Name": "KillAuraSync",
+      "ParentName": "TargetESP",
+      "id": 23
+    },
+    {
+      "Boolean": true,
+      "Name": "NoC03",
+      "ParentName": "Stuck",
+      "id": 7906
+    },
+    {
+      "Boolean": true,
+      "Name": "NoC08",
+      "ParentName": "Stuck",
+      "id": 10478
+    },
+    {
+      "Boolean": false,
+      "Name": "NoC0F",
+      "ParentName": "Stuck",
+      "id": 12208
+    },
+    {
+      "Boolean": false,
+      "Name": "NoS32",
+      "ParentName": "Stuck",
+      "id": 1955
+    },
+    {
+      "Boolean": false,
+      "Name": "NoMove",
+      "ParentName": "Stuck",
+      "id": 15706
+    },
+    {
+      "Boolean": false,
+      "Name": "NoPreMove",
+      "ParentName": "Stuck",
+      "id": 8277
+    },
+    {
+      "Boolean": false,
+      "Name": "NoPostMove",
+      "ParentName": "Stuck",
+      "id": 6070
+    },
+    {
+      "Boolean": false,
+      "Name": "NoUpdateMove",
+      "ParentName": "Stuck",
+      "id": 13620
+    },
+    {
+      "Boolean": true,
+      "Name": "DisableOnWorld",
+      "ParentName": "Stuck",
+      "id": 7229
+    },
+    {
+      "SelectedOption": "Augustus",
+      "Name": "Mode",
+      "ParentName": "Cape",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "OnlyOwn",
+      "ParentName": "Cape",
+      "id": 2
+    },
+    {
+      "SelectedOption": "Center",
+      "Name": "Align",
+      "ParentName": "DynamicIsland",
+      "id": 1
+    },
+    {
+      "Boolean": true,
+      "Name": "ShowPing",
+      "ParentName": "DynamicIsland",
+      "id": 2
+    },
+    {
+      "Boolean": true,
+      "Name": "ShowServer",
+      "ParentName": "DynamicIsland",
+      "id": 3
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 140,
+      "Name": "Background",
+      "ParentName": "DynamicIsland",
+      "id": 4
+    },
+    {
+      "Red": 80,
+      "Green": 220,
+      "Blue": 120,
+      "Alpha": 255,
+      "Name": "Accent",
+      "ParentName": "DynamicIsland",
+      "id": 5
+    },
+    {
+      "Value": 8.0,
+      "Name": "YOffset",
+      "ParentName": "DynamicIsland",
+      "id": 6
+    },
+    {
+      "Value": 11.0,
+      "Name": "Radius",
+      "ParentName": "DynamicIsland",
+      "id": 7
+    },
+    {
+      "Boolean": true,
+      "Name": "Shadow",
+      "ParentName": "BreakProgress",
+      "id": 1
+    },
+    {
+      "Red": 255,
+      "Green": 255,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "Color",
+      "ParentName": "BreakProgress",
+      "id": 2
+    },
+    {
+      "Red": 255,
+      "Green": 50,
+      "Blue": 50,
+      "Alpha": 180,
+      "Name": "Color",
+      "ParentName": "HitMark",
+      "id": 1
+    },
+    {
+      "Value": 0.12,
+      "Name": "Size",
+      "ParentName": "HitMark",
+      "id": 2
+    },
+    {
+      "Value": 8.0,
+      "Name": "Anim Speed",
+      "ParentName": "HitMark",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "Pulse Animation",
+      "ParentName": "HitMark",
+      "id": 4
+    },
+    {
+      "Value": 5.0,
+      "Name": "X",
+      "ParentName": "KeyStrokes",
+      "id": 1
+    },
+    {
+      "Value": 120.0,
+      "Name": "Y",
+      "ParentName": "KeyStrokes",
+      "id": 2
+    },
+    {
+      "Value": 1.0,
+      "Name": "Scale",
+      "ParentName": "KeyStrokes",
+      "id": 3
+    },
+    {
+      "Boolean": true,
+      "Name": "MouseButtons",
+      "ParentName": "KeyStrokes",
+      "id": 4
+    },
+    {
+      "Boolean": true,
+      "Name": "JumpBar",
+      "ParentName": "KeyStrokes",
+      "id": 5
+    },
+    {
+      "Red": 0,
+      "Green": 0,
+      "Blue": 0,
+      "Alpha": 140,
+      "Name": "Background",
+      "ParentName": "KeyStrokes",
+      "id": 6
+    },
+    {
+      "Red": 255,
+      "Green": 255,
+      "Blue": 255,
+      "Alpha": 180,
+      "Name": "Pressed",
+      "ParentName": "KeyStrokes",
+      "id": 7
+    },
+    {
+      "Red": 255,
+      "Green": 255,
+      "Blue": 255,
+      "Alpha": 255,
+      "Name": "Text",
+      "ParentName": "KeyStrokes",
+      "id": 8
+    },
+    {
+      "Boolean": false,
+      "Name": "C00 KeepAlive",
+      "ParentName": "CustomDisabler",
+      "id": 1
+    },
+    {
+      "Boolean": false,
+      "Name": "C01 Chat",
+      "ParentName": "CustomDisabler",
+      "id": 2
+    },
+    {
+      "Boolean": false,
+      "Name": "C02 UseEntity",
+      "ParentName": "CustomDisabler",
+      "id": 3
+    },
+    {
+      "Boolean": false,
+      "Name": "C03 Player",
+      "ParentName": "CustomDisabler",
+      "id": 4
+    },
+    {
+      "Boolean": false,
+      "Name": "C07 Digging",
+      "ParentName": "CustomDisabler",
+      "id": 5
+    },
+    {
+      "Boolean": false,
+      "Name": "C08 Placement",
+      "ParentName": "CustomDisabler",
+      "id": 6
+    },
+    {
+      "Boolean": false,
+      "Name": "C09 HeldItem",
+      "ParentName": "CustomDisabler",
+      "id": 7
+    },
+    {
+      "Boolean": false,
+      "Name": "C0A Animation",
+      "ParentName": "CustomDisabler",
+      "id": 8
+    },
+    {
+      "Boolean": false,
+      "Name": "C0B EntityAction",
+      "ParentName": "CustomDisabler",
+      "id": 9
+    },
+    {
+      "Boolean": false,
+      "Name": "C0C Input",
+      "ParentName": "CustomDisabler",
+      "id": 10
+    },
+    {
+      "Boolean": false,
+      "Name": "C0D CloseWindow",
+      "ParentName": "CustomDisabler",
+      "id": 11
+    },
+    {
+      "Boolean": false,
+      "Name": "C0E ClickWindow",
+      "ParentName": "CustomDisabler",
+      "id": 12
+    },
+    {
+      "Boolean": false,
+      "Name": "C0F ConfirmTransaction",
+      "ParentName": "CustomDisabler",
+      "id": 13
+    },
+    {
+      "Boolean": false,
+      "Name": "C10 CreativeInv",
+      "ParentName": "CustomDisabler",
+      "id": 14
+    },
+    {
+      "Boolean": false,
+      "Name": "C11 EnchantItem",
+      "ParentName": "CustomDisabler",
+      "id": 15
+    },
+    {
+      "Boolean": false,
+      "Name": "C12 UpdateSign",
+      "ParentName": "CustomDisabler",
+      "id": 16
+    },
+    {
+      "Boolean": false,
+      "Name": "C13 Abilities",
+      "ParentName": "CustomDisabler",
+      "id": 17
+    },
+    {
+      "Boolean": false,
+      "Name": "C14 TabComplete",
+      "ParentName": "CustomDisabler",
+      "id": 18
+    },
+    {
+      "Boolean": false,
+      "Name": "C15 ClientSettings",
+      "ParentName": "CustomDisabler",
+      "id": 19
+    },
+    {
+      "Boolean": false,
+      "Name": "C16 ClientStatus",
+      "ParentName": "CustomDisabler",
+      "id": 20
+    },
+    {
+      "Boolean": false,
+      "Name": "C17 CustomPayload",
+      "ParentName": "CustomDisabler",
+      "id": 21
+    },
+    {
+      "Boolean": false,
+      "Name": "C18 Spectate",
+      "ParentName": "CustomDisabler",
+      "id": 22
+    },
+    {
+      "Boolean": false,
+      "Name": "C19 ResourcePack",
+      "ParentName": "CustomDisabler",
+      "id": 23
+    },
+    {
+      "Boolean": false,
+      "Name": "S00 KeepAlive",
+      "ParentName": "CustomDisabler",
+      "id": 30
+    },
+    {
+      "Boolean": false,
+      "Name": "S01 JoinGame",
+      "ParentName": "CustomDisabler",
+      "id": 31
+    },
+    {
+      "Boolean": false,
+      "Name": "S02 Chat",
+      "ParentName": "CustomDisabler",
+      "id": 32
+    },
+    {
+      "Boolean": false,
+      "Name": "S03 TimeUpdate",
+      "ParentName": "CustomDisabler",
+      "id": 33
+    },
+    {
+      "Boolean": false,
+      "Name": "S04 Equipment",
+      "ParentName": "CustomDisabler",
+      "id": 34
+    },
+    {
+      "Boolean": false,
+      "Name": "S05 SpawnPosition",
+      "ParentName": "CustomDisabler",
+      "id": 35
+    },
+    {
+      "Boolean": false,
+      "Name": "S06 UpdateHealth",
+      "ParentName": "CustomDisabler",
+      "id": 36
+    },
+    {
+      "Boolean": false,
+      "Name": "S07 Respawn",
+      "ParentName": "CustomDisabler",
+      "id": 37
+    },
+    {
+      "Boolean": false,
+      "Name": "S08 PosLook",
+      "ParentName": "CustomDisabler",
+      "id": 38
+    },
+    {
+      "Boolean": false,
+      "Name": "S09 HeldItem",
+      "ParentName": "CustomDisabler",
+      "id": 39
+    },
+    {
+      "Boolean": false,
+      "Name": "S0A UseBed",
+      "ParentName": "CustomDisabler",
+      "id": 40
+    },
+    {
+      "Boolean": false,
+      "Name": "S0B Animation",
+      "ParentName": "CustomDisabler",
+      "id": 41
+    },
+    {
+      "Boolean": false,
+      "Name": "S0C SpawnPlayer",
+      "ParentName": "CustomDisabler",
+      "id": 42
+    },
+    {
+      "Boolean": false,
+      "Name": "S0D CollectItem",
+      "ParentName": "CustomDisabler",
+      "id": 43
+    },
+    {
+      "Boolean": false,
+      "Name": "S0E SpawnObject",
+      "ParentName": "CustomDisabler",
+      "id": 44
+    },
+    {
+      "Boolean": false,
+      "Name": "S0F SpawnMob",
+      "ParentName": "CustomDisabler",
+      "id": 45
+    },
+    {
+      "Boolean": false,
+      "Name": "S10 SpawnPainting",
+      "ParentName": "CustomDisabler",
+      "id": 46
+    },
+    {
+      "Boolean": false,
+      "Name": "S11 SpawnXPOrb",
+      "ParentName": "CustomDisabler",
+      "id": 47
+    },
+    {
+      "Boolean": false,
+      "Name": "S12 Velocity",
+      "ParentName": "CustomDisabler",
+      "id": 48
+    },
+    {
+      "Boolean": false,
+      "Name": "S13 DestroyEntities",
+      "ParentName": "CustomDisabler",
+      "id": 49
+    },
+    {
+      "Boolean": false,
+      "Name": "S14 Entity",
+      "ParentName": "CustomDisabler",
+      "id": 50
+    },
+    {
+      "Boolean": false,
+      "Name": "S18 EntityTeleport",
+      "ParentName": "CustomDisabler",
+      "id": 51
+    },
+    {
+      "Boolean": false,
+      "Name": "S19 EntityHeadLook",
+      "ParentName": "CustomDisabler",
+      "id": 52
+    },
+    {
+      "Boolean": false,
+      "Name": "S1B EntityAttach",
+      "ParentName": "CustomDisabler",
+      "id": 53
+    },
+    {
+      "Boolean": false,
+      "Name": "S1C EntityMetadata",
+      "ParentName": "CustomDisabler",
+      "id": 54
+    },
+    {
+      "Boolean": false,
+      "Name": "S1D EntityEffect",
+      "ParentName": "CustomDisabler",
+      "id": 55
+    },
+    {
+      "Boolean": false,
+      "Name": "S1E RemoveEffect",
+      "ParentName": "CustomDisabler",
+      "id": 56
+    },
+    {
+      "Boolean": false,
+      "Name": "S1F SetExperience",
+      "ParentName": "CustomDisabler",
+      "id": 57
+    },
+    {
+      "Boolean": false,
+      "Name": "S20 EntityProperties",
+      "ParentName": "CustomDisabler",
+      "id": 58
+    },
+    {
+      "Boolean": false,
+      "Name": "S21 ChunkData",
+      "ParentName": "CustomDisabler",
+      "id": 59
+    },
+    {
+      "Boolean": false,
+      "Name": "S22 MultiBlockChange",
+      "ParentName": "CustomDisabler",
+      "id": 60
+    },
+    {
+      "Boolean": false,
+      "Name": "S23 BlockChange",
+      "ParentName": "CustomDisabler",
+      "id": 61
+    },
+    {
+      "Boolean": false,
+      "Name": "S24 BlockAction",
+      "ParentName": "CustomDisabler",
+      "id": 62
+    },
+    {
+      "Boolean": false,
+      "Name": "S25 BlockBreakAnim",
+      "ParentName": "CustomDisabler",
+      "id": 63
+    },
+    {
+      "Boolean": false,
+      "Name": "S26 MapChunkBulk",
+      "ParentName": "CustomDisabler",
+      "id": 64
+    },
+    {
+      "Boolean": false,
+      "Name": "S27 Explosion",
+      "ParentName": "CustomDisabler",
+      "id": 65
+    },
+    {
+      "Boolean": false,
+      "Name": "S28 Effect",
+      "ParentName": "CustomDisabler",
+      "id": 66
+    },
+    {
+      "Boolean": false,
+      "Name": "S29 SoundEffect",
+      "ParentName": "CustomDisabler",
+      "id": 67
+    },
+    {
+      "Boolean": false,
+      "Name": "S2A Particles",
+      "ParentName": "CustomDisabler",
+      "id": 68
+    },
+    {
+      "Boolean": false,
+      "Name": "S2B GameState",
+      "ParentName": "CustomDisabler",
+      "id": 69
+    },
+    {
+      "Boolean": false,
+      "Name": "S2C SpawnGlobal",
+      "ParentName": "CustomDisabler",
+      "id": 70
+    },
+    {
+      "Boolean": false,
+      "Name": "S2D OpenWindow",
+      "ParentName": "CustomDisabler",
+      "id": 71
+    },
+    {
+      "Boolean": false,
+      "Name": "S2E CloseWindow",
+      "ParentName": "CustomDisabler",
+      "id": 72
+    },
+    {
+      "Boolean": false,
+      "Name": "S2F SetSlot",
+      "ParentName": "CustomDisabler",
+      "id": 73
+    },
+    {
+      "Boolean": false,
+      "Name": "S30 WindowItems",
+      "ParentName": "CustomDisabler",
+      "id": 74
+    },
+    {
+      "Boolean": false,
+      "Name": "S31 WindowProperty",
+      "ParentName": "CustomDisabler",
+      "id": 75
+    },
+    {
+      "Boolean": false,
+      "Name": "S32 ConfirmTransaction",
+      "ParentName": "CustomDisabler",
+      "id": 76
+    },
+    {
+      "Boolean": false,
+      "Name": "S33 UpdateSign",
+      "ParentName": "CustomDisabler",
+      "id": 77
+    },
+    {
+      "Boolean": false,
+      "Name": "S34 Maps",
+      "ParentName": "CustomDisabler",
+      "id": 78
+    },
+    {
+      "Boolean": false,
+      "Name": "S35 TileEntity",
+      "ParentName": "CustomDisabler",
+      "id": 79
+    },
+    {
+      "Boolean": false,
+      "Name": "S36 SignEditor",
+      "ParentName": "CustomDisabler",
+      "id": 80
+    },
+    {
+      "Boolean": false,
+      "Name": "S37 Statistics",
+      "ParentName": "CustomDisabler",
+      "id": 81
+    },
+    {
+      "Boolean": false,
+      "Name": "S38 PlayerList",
+      "ParentName": "CustomDisabler",
+      "id": 82
+    },
+    {
+      "Boolean": false,
+      "Name": "S39 Abilities",
+      "ParentName": "CustomDisabler",
+      "id": 83
+    },
+    {
+      "Boolean": false,
+      "Name": "S3A TabComplete",
+      "ParentName": "CustomDisabler",
+      "id": 84
+    },
+    {
+      "Boolean": false,
+      "Name": "S3B ScoreboardObj",
+      "ParentName": "CustomDisabler",
+      "id": 85
+    },
+    {
+      "Boolean": false,
+      "Name": "S3C UpdateScore",
+      "ParentName": "CustomDisabler",
+      "id": 86
+    },
+    {
+      "Boolean": false,
+      "Name": "S3D DisplayScoreboard",
+      "ParentName": "CustomDisabler",
+      "id": 87
+    },
+    {
+      "Boolean": false,
+      "Name": "S3E Teams",
+      "ParentName": "CustomDisabler",
+      "id": 88
+    },
+    {
+      "Boolean": false,
+      "Name": "S3F CustomPayload",
+      "ParentName": "CustomDisabler",
+      "id": 89
+    },
+    {
+      "Boolean": false,
+      "Name": "S40 Disconnect",
+      "ParentName": "CustomDisabler",
+      "id": 90
+    },
+    {
+      "Boolean": false,
+      "Name": "S41 Difficulty",
+      "ParentName": "CustomDisabler",
+      "id": 91
+    },
+    {
+      "Boolean": false,
+      "Name": "S42 CombatEvent",
+      "ParentName": "CustomDisabler",
+      "id": 92
+    },
+    {
+      "Boolean": false,
+      "Name": "S43 Camera",
+      "ParentName": "CustomDisabler",
+      "id": 93
+    },
+    {
+      "Boolean": false,
+      "Name": "S44 WorldBorder",
+      "ParentName": "CustomDisabler",
+      "id": 94
+    },
+    {
+      "Boolean": false,
+      "Name": "S45 Title",
+      "ParentName": "CustomDisabler",
+      "id": 95
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+package net.augustus.utils.skid.atani;
+
+import net.minecraft.util.AxisAlignedBB;
+import net.minecraft.util.Vec3;
+
+public class VecUtil {
+    public VecUtil() {
+    }
+
+    public static Vec3 getNearestPointBB(Vec3 eye, AxisAlignedBB box) {
+        double[] origin = new double[]{eye.xCoord, eye.yCoord, eye.zCoord};
+        double[] destMins = new double[]{box.minX, box.minY, box.minZ};
+        double[] destMaxs = new double[]{box.maxX, box.maxY, box.maxZ};
+
+        for(int i = 0; i < 3; ++i) {
+            if (origin[i] > destMaxs[i]) {
+                origin[i] = destMaxs[i];
+            } else if (origin[i] < destMins[i]) {
+                origin[i] = destMins[i];
+            }
+        }
+
+        return new Vec3(origin[0], origin[1], origin[2]);
+    }
+}
+

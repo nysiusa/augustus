@@ -1,0 +1,626 @@
+[
+  {
+    "Name": "AntiKnockBack",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "Velocity",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "KillAura",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "BetterItem",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "AutoProjectile",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AutoWeapon",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "Timer",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "TimerRange",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "LegitReach",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "ImprovedJumpReg",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "ImprovedHitReg",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "BowAimBot",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "KeepSprint",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AutoRod",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AntiBot",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "Teams",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "BackTrack",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "CombatHelper",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AutoSoup",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AutoClicker",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AntiFireBall",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "Criticals",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "MotionGraph",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "MoreKB",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "MurderThingy",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "ArrayList",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "ClickGui",
+    "Toggled": false,
+    "Key": 54,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "FastBow",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "COMBAT"
+  },
+  {
+    "Name": "AttackEffects",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "ESP",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "StorageESP",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "BlockAnimation",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "FullBright",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Protector",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "ChinaHat",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "NameTags",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "HUD",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Tracers",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "ItemESP",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Scoreboard",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "BlockESP",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Barriers",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Line",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Ambiance",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Crosshair",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Trajectories",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Projectiles",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "CustomGlint",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "CustomItemPos",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Sprint",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Jesus",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "NoSlowDown",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Speed",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Timer",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Strafe",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Blink",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "TestModule",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "Fly",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "BugUp",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "TargetStrafe",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "FastLadder",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Spider",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "NoWeb",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Step",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "LongJump",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "VClip",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "SafeWalk",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "NoFall",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "AutoArmor",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "InvCleaner",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "ChestStealer",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "Inventory",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "Notifications",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "AutoTool",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "FakeLag",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "Teleport",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "Phase",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "Regen",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "PLAYER"
+  },
+  {
+    "Name": "FastBreak",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "WORLD"
+  },
+  {
+    "Name": "Breaker",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "WORLD"
+  },
+  {
+    "Name": "FastPlace",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "WORLD"
+  },
+  {
+    "Name": "Scaffold",
+    "Toggled": false,
+    "Key": 45,
+    "Category": "WORLD"
+  },
+  {
+    "Name": "Spammer",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "MidClick",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "Disabler",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "AutoPlay",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "AutoRegister",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "AntiAim",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "Fixes",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "AutoWalk",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "StaffDetector",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "Shaders",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "FlagDetector",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "NoOverlay",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "TargetESP",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "Stuck",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MOVEMENT"
+  },
+  {
+    "Name": "Eagle",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "WORLD"
+  },
+  {
+    "Name": "Discordrpc",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "MISC"
+  },
+  {
+    "Name": "Cape",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "DynamicIsland",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "BreakProgress",
+    "Toggled": true,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "HitMark",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "KeyStrokes",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "RENDER"
+  },
+  {
+    "Name": "CustomDisabler",
+    "Toggled": false,
+    "Key": 0,
+    "Category": "MISC"
+  }
+]

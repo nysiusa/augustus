@@ -1,0 +1,43 @@
+# Build outputs
+/out/
+/build/
+/bin/
+/temp/
+/jars/
+*.class
+
+# Packaged binaries & backups
+*.jar
+!/lib/*.jar
+!/src/lombok.jar
+*.rar
+*.7z
+*.zip
+!/lib/*.zip
+AugustusX-Linux.jar
+Client.jar
+natives-linux
+
+# IntelliJ IDEA project files
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usageTracker.xml
+.idea/*.iws
+*.iml
+!Client/Client.iml
+
+# Minecraft runtime data & logs
+crash-reports/
+saves/
+logs/
+*.log
+usercache.json
+user.cfg
+servers.dat
+options.txt
+optionsof.txt
+
+# OS files
+.DS_Store
+Thumbs.db
