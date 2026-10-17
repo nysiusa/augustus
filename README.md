@@ -5,10 +5,11 @@
 </p>
 
 <p align="center">
-  <b>Современный Minecraft 1.8.8 клиент на базе MCP с интеграцией ViaMCP, OptiFine и шейдеров.</b>
+  <b>Modern Minecraft 1.8.8 client based on MCP with OptiFine, ViaMCP, custom shaders, and rich customization.</b>
 </p>
 
 <p align="center">
+  <a href="https://github.com/nysiusa/augustus/releases"><img src="https://img.shields.io/github/v/release/nysiusa/augustus?color=blue&label=Release" alt="Latest Release"/></a>
   <img src="https://img.shields.io/badge/Minecraft-1.8.8-brightgreen.svg" alt="Minecraft 1.8.8"/>
   <img src="https://img.shields.io/badge/Java-8%20(JDK%201.8)-orange.svg" alt="Java 8"/>
   <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-blue.svg" alt="Platform"/>
@@ -18,122 +19,146 @@
 
 ---
 
-## 📖 Описание
+## 📖 Overview
 
-**Augustus X** — продвинутый кастомный клиент Minecraft 1.8.8 (MCP), включающий в себя:
-* 🌐 **ViaMCP** (ViaVersion, ViaBackwards, ViaRewind) — подключение к серверам версий от 1.7 до новейших 1.20+.
-* ⚡ **OptiFine HD** с полной поддержкой динамического освещения, кастомных текстур и шейдеров.
-* 🎮 **Discord Rich Presence** — отображение текущего статуса и сервера в Discord.
-* 🎨 **GUI & Кастомизация** — ClickGUI, HUD, менеджер альтов, гибкая система конфигов и профилей настроек.
-* 🐧🪟 **Кроссплатформенность** — нативные библиотеки (LWJGL, OpenAL, JInput) под Linux и Windows уже включены в репозиторий.
+**Augustus X** is an advanced custom Minecraft 1.8.8 client built on top of MCP (Mod Coder Pack). It is designed for maximum performance, extensive visual customizability, and multi-version multiplayer support.
+
+### ✨ Key Features
+* 🌐 **ViaMCP (Multi-Version Protocol)**: Seamlessly connect to Minecraft servers running versions from **1.7.x all the way up to 1.20.x+** with built-in ViaVersion, ViaBackwards, and ViaRewind.
+* ⚡ **OptiFine HD & Shaders**: Integrated OptiFine support with custom shaders, dynamic lighting, connected textures, and fast rendering.
+* 🎮 **Discord Rich Presence**: Real-time rich presence showing server IP, in-game activity, and elapsed time.
+* 🎨 **Modern Interface**: Custom ClickGUI, customizable HUD, Alt Manager, and configuration profile management.
+* 🐧🪟 **Cross-Platform**: Complete native libraries (LWJGL, OpenAL, JInput) for both **Linux** and **Windows** are included directly in the repository.
 
 ---
 
-## 🛠 Системные требования
+## 📦 Download Pre-built Releases
+
+Pre-compiled ready-to-run releases are published under the [**Releases**](https://github.com/nysiusa/augustus/releases) page.
+
+### 🐧 Running Pre-compiled Version on Linux
+
+1. Download `AugustusX-Linux.tar.gz` (or `AugustusX-Linux.jar` + `natives-linux/`).
+2. Make sure you have **Java 8 (OpenJDK 1.8)** installed:
+   ```bash
+   sudo apt install openjdk-8-jdk -y
+   ```
+3. Run with the launcher script:
+   ```bash
+   chmod +x run.sh
+   ./run.sh
+   ```
+   Or launch directly via terminal:
+   ```bash
+   /usr/lib/jvm/java-1.8.0-openjdk-amd64/bin/java -Xmx4g -Djava.library.path=./natives-linux -noverify -jar AugustusX-Linux.jar
+   ```
+
+### 🪟 Running Pre-compiled Version on Windows
+
+1. Download `AugustusX-Windows.zip`.
+2. Extract the archive and ensure **Java 8** is installed on your system.
+3. Double-click `run.bat` or run:
+   ```cmd
+   run.bat
+   ```
+
+---
+
+## 🛠 System Requirements
 
 > [!IMPORTANT]
-> Для сборки и запуска **строго требуется Java 8 (JDK 1.8)**.  
-> Клиент Minecraft 1.8.8 MCP не поддерживает компиляцию под Java 9 и новее!
+> **Java 8 (JDK 1.8) is strictly required** for compiling and running this client.  
+> Minecraft 1.8.8 MCP is incompatible with Java 9+ runtimes without bytecode manipulation.
 
-* **JDK**: OpenJDK 8, Azul Zulu 8 или Eclipse Temurin 8
-* **ОС**: Linux (Ubuntu, Debian, Arch, Fedora и др.) или Windows 10/11 (x64)
-* **Память**: минимум 4 ГБ ОЗУ (рекомендуется выделить от 2 до 4 ГБ под JVM)
-
----
-
-## 🚀 Инструкция по сборке и запуску
-
-Вы можете собирать и запускать клиент как **через автоматические скрипты в терминале**, так и через **IntelliJ IDEA**.
+* **Java Development Kit**: Java 8 (OpenJDK 8, Azul Zulu 8, or Eclipse Temurin 8).
+* **Operating System**: Linux (Ubuntu, Debian, Arch, Fedora, etc.) or Windows 10/11 (64-bit).
+* **RAM**: 4 GB minimum (2–4 GB allocated for the JVM).
 
 ---
 
-### 🐧 Сборка и запуск под Linux
+## 🔨 Building from Source
 
-#### 1. Установка зависимостей (Ubuntu/Debian)
+You can build the client either via the automated CLI scripts or using **IntelliJ IDEA**.
+
+### 🐧 Building on Linux
+
+#### 1. Install prerequisites
 ```bash
-sudo apt update
-sudo apt install openjdk-8-jdk rsync unzip -y
+# Ubuntu / Debian
+sudo apt update && sudo apt install openjdk-8-jdk rsync unzip git -y
+
+# Arch Linux
+sudo pacman -S jdk8-openjdk rsync unzip git
 ```
 
-*(Для Arch Linux: `sudo pacman -S jdk8-openjdk`)*
-
-#### 2. Клонирование репозитория
+#### 2. Clone the repository
 ```bash
 git clone https://github.com/nysiusa/augustus.git
 cd augustus
 ```
 
-#### 3. Сборка клиента через скрипт
-Скрипт автоматически найдет Java 8, скомпилирует исходники, упакует fat JAR и настроит нативные библиотеки:
+#### 3. Build the client
+Run the automated build script:
 ```bash
 chmod +x build.sh run.sh
 ./build.sh
 ```
+The script will compile all 2,200+ Java sources, shade dependencies, and produce `out/artifacts/AugustusX_jar/Client.jar`.
 
-Готовый артефакт будет создан по пути:
-`out/artifacts/AugustusX_jar/Client.jar`
-
-#### 4. Запуск клиента
+#### 4. Run the client
 ```bash
 ./run.sh
 ```
 
 ---
 
-### 🪟 Сборка и запуск под Windows
+### 🪟 Building on Windows
 
-#### 1. Установка Java 8 JDK
-1. Скачайте и установите **Java 8 JDK**:
-   - [Adoptium Eclipse Temurin 8 (LTS)](https://adoptium.net/temurin/releases/?version=8) или [Azul Zulu 8](https://www.azul.com/downloads/?version=java-8-lts&os=windows&architecture=x86-64-bit&package=jdk).
-2. Убедитесь, что переменная среды `JAVA_HOME` указывает на папку с JDK (например, `C:\Program Files\Eclipse Adoptium\jdk-8.x.x`), а `%JAVA_HOME%\bin` добавлен в `PATH`.
+#### 1. Prerequisites
+1. Install **Java 8 JDK**:
+   - [Adoptium Eclipse Temurin 8 (LTS)](https://adoptium.net/temurin/releases/?version=8) or [Azul Zulu 8 (LTS)](https://www.azul.com/downloads/?version=java-8-lts&os=windows&architecture=x86-64-bit&package=jdk).
+2. Ensure `JAVA_HOME` points to your JDK 8 installation directory and `%JAVA_HOME%\bin` is in your system `PATH`.
 
-#### 2. Клонирование репозитория
+#### 2. Clone and build
 ```cmd
 git clone https://github.com/nysiusa/augustus.git
 cd augustus
-```
-
-#### 3. Сборка через `build.bat`
-* Дважды кликните по `build.bat` или выполните в командной строке:
-```cmd
 build.bat
 ```
-Скрипт скомпилирует проект, объединит зависимости и создаст готовый `Client.jar`.
 
-#### 4. Запуск через `run.bat`
-* Дважды кликните по `run.bat` или выполните:
+#### 3. Launch the client
 ```cmd
 run.bat
 ```
 
 ---
 
-### 💡 Разработка и запуск через IntelliJ IDEA (Linux & Windows)
+### 💡 Developing with IntelliJ IDEA
 
-Проект полностью настроен для работы в среде **IntelliJ IDEA**:
+The repository includes pre-configured project and run configurations for **IntelliJ IDEA**:
 
-1. Откройте **IntelliJ IDEA**.
-2. Нажмите **Open** и выберите корневую папку репозитория `augustus`.
-3. Перейдите в **File** ➔ **Project Structure** (`Ctrl + Alt + Shift + S`):
-   - **Project SDK**: выберите установленный **Java 1.8**.
-   - **Project language level**: выберите **8 - Lambdas, type annotations etc.**
-   - Убедитесь, что в разделе **Modules** у модуля `Client` папка `src` помечена как **Sources**, а `lib` подключена в Dependencies.
-4. **Запуск из среды разработки**:
-   - В верхнем меню выберите готовый профиль запуска: **`AugustusX NoVer`** или **`AugustusX Verified`**.
-   - Нажмите зеленую кнопку **Run** (`Shift + F10`).
-5. **Сборка артефакта через IDEA**:
-   - Меню: **Build** ➔ **Build Artifacts...** ➔ **AugustusX:jar** ➔ **Build**.
-   - Скомпилированный файл появится в `out/artifacts/AugustusX_jar/Client.jar`.
+1. Open **IntelliJ IDEA**.
+2. Select **File ➔ Open** and choose the `augustus` project root directory.
+3. Go to **File ➔ Project Structure** (`Ctrl + Alt + Shift + S`):
+   - **Project SDK**: Select **1.8 (Java 8)**.
+   - **Project language level**: Select **8 - Lambdas, type annotations etc.**
+   - Verify that module `Client` has `src` marked as **Sources** and `lib` attached as a dependency.
+4. **Running**:
+   - Select either **`AugustusX NoVer`** or **`AugustusX Verified`** from the run configurations dropdown.
+   - Click the green **Run** button (`Shift + F10`).
+5. **Building the JAR artifact**:
+   - Navigate to **Build ➔ Build Artifacts... ➔ AugustusX:jar ➔ Build**.
+   - Output JAR will be generated at `out/artifacts/AugustusX_jar/Client.jar`.
 
 ---
 
-## ⚙️ Параметры запуска JVM
+## ⚙️ Recommended JVM Arguments
 
-Если вы запускаете клиент вручную или через кастомный лаунчер, обязательно используйте следующие флаги JVM:
+If launching through a custom launcher or script, use the following VM arguments:
 
 ```bash
 java -Xmx4g \
-     -Djava.library.path="natives-linux:src" \
+     -Djava.library.path="./natives-linux:src" \
      -noverify \
      -XX:+UnlockExperimentalVMOptions \
      -XX:+UseG1GC \
@@ -149,51 +174,52 @@ java -Xmx4g \
      -jar Client.jar
 ```
 
-> [!NOTE]
-> На Windows замените аргумент путей нативных библиотек на:  
-> `-Djava.library.path="natives-windows;src"`
+*(For Windows, replace `-Djava.library.path` with `-Djava.library.path="natives-windows;src"`)*
 
 ---
 
-## 📁 Структура проекта
+## 📁 Repository Structure
 
 ```text
-├── src/                  # Исходный код клиента (net, me, optifine, shaders, viamcp)
-│   ├── Start.java        # Главная точка входа
-│   ├── StartWithNoVerify.java # Точка входа с отключенной верификацией байткода
-│   └── ...               # Нативные библиотеки (*.so, *.dll, *.dylib), шрифты и шейдеры
-├── lib/                  # JAR-библиотеки зависимостей (LWJGL, Netty, Slick, Discord RPC и др.)
-├── ViaMCP/               # Конфигурационные файлы ViaVersion, ViaBackwards, ViaRewind
-├── gugustus/             # Конфигурации клиента, настройки модулей, альты и шейдеры
-├── .idea/                # Настройки проекта IntelliJ IDEA, профили запуска и артефакты
-├── build.sh              # Автоматический скрипт сборки для Linux
-├── run.sh                # Скрипт запуска для Linux
-├── build.bat             # Автоматический скрипт сборки для Windows
-├── run.bat               # Скрипт запуска для Windows
-└── RandomID.py           # Утилита рандомизации ID модулей
+├── src/                  # Client source code (MCP, OptiFine, ViaMCP, shaders, UI)
+│   ├── Start.java        # Standard entrypoint
+│   ├── StartWithNoVerify.java # Entrypoint bypassing bytecode verification
+│   └── ...               # Assets, fonts, native binaries, and shaders
+├── lib/                  # Dependency libraries (LWJGL 2.9, Netty, Slick2D, DiscordRPC)
+├── natives-linux/        # Extracted 64-bit & 32-bit Linux shared libraries (.so)
+├── natives-windows/      # Extracted 64-bit & 32-bit Windows DLL libraries (.dll)
+├── ViaMCP/               # Configuration files for ViaMCP protocols
+├── gugustus/             # Client presets, configs, alt storage, and shader settings
+├── .idea/                # Pre-configured IntelliJ IDEA project structure and artifacts
+├── .github/workflows/    # CI/CD workflows for automated build and releases
+├── build.sh              # Linux automated compilation and packaging script
+├── run.sh                # Linux launch script
+├── build.bat             # Windows automated compilation and packaging script
+├── run.bat               # Windows launch script
+└── RandomID.py           # Utility for randomizing module settings IDs
 ```
 
 ---
 
-## ❓ Часто задаваемые вопросы (Troubleshooting)
+## ❓ Troubleshooting & FAQ
 
 <details>
-<summary><b>1. Ошибка <code>java.lang.UnsupportedClassVersionError: ... (class file version 61.0)</code></b></summary>
-Вы используете более новую версию Java (например, Java 17 или 21). Установите <b>Java 8 (JDK 1.8)</b> и задайте её в <code>JAVA_HOME</code> или в Project SDK в IntelliJ IDEA.
+<summary><b>1. <code>java.lang.UnsupportedClassVersionError: ... (class file version 61.0)</code></b></summary>
+You are running Java 17 or higher. Minecraft 1.8.8 MCP requires <b>Java 8 (JDK 1.8)</b>. Install Java 8 and point <code>JAVA_HOME</code> or your launcher to it.
 </details>
 
 <details>
-<summary><b>2. Ошибка <code>java.lang.UnsatisfiedLinkError: no lwjgl in java.library.path</code></b></summary>
-JVM не может обнаружить нативные библиотеки для вашей ОС. Убедитесь, что аргумент <code>-Djava.library.path</code> указывает на директорию с библиотеками (<code>natives-linux</code> или <code>src</code> для Linux, <code>natives-windows</code> или <code>src</code> для Windows).
+<summary><b>2. <code>java.lang.UnsatisfiedLinkError: no lwjgl in java.library.path</code></b></summary>
+The JVM cannot locate the native LWJGL libraries. Make sure <code>-Djava.library.path</code> is set to <code>natives-linux</code> (Linux) or <code>natives-windows</code> (Windows).
 </details>
 
 <details>
-<summary><b>3. Ошибка <code>java.lang.VerifyError</code></b></summary>
-Убедитесь, что в аргументах запуска передан флаг <b><code>-noverify</code></b>, либо запускайте клиент через класс <code>StartWithNoVerify</code>.
+<summary><b>3. <code>java.lang.VerifyError</code> during startup</b></summary>
+Add the <b><code>-noverify</code></b> flag to your JVM arguments, or launch via the <code>StartWithNoVerify</code> main class.
 </details>
 
 ---
 
-## 📜 Лицензия
+## 📜 License
 
-Проект распространяется под лицензией [GNU General Public License v3.0](LICENSE).
+This project is licensed under the [GNU General Public License v3.0](LICENSE).

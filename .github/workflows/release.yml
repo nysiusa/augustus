@@ -1,0 +1,63 @@
+name: Build & Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build Augustus X Client
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 8
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'zulu'
+          java-version: '8'
+
+      - name: Make scripts executable
+        run: chmod +x build.sh run.sh
+
+      - name: Build Client JAR
+        run: ./build.sh
+
+      - name: Prepare Linux Bundle
+        run: |
+          mkdir -p release-linux
+          cp out/artifacts/AugustusX_jar/Client.jar release-linux/AugustusX-Linux.jar
+          cp run.sh release-linux/
+          cp -r natives-linux release-linux/
+          cd release-linux
+          tar -czvf ../AugustusX-Linux.tar.gz *
+          cd ..
+
+      - name: Prepare Windows Bundle
+        run: |
+          mkdir -p release-windows
+          cp out/artifacts/AugustusX_jar/Client.jar release-windows/AugustusX.jar
+          cp run.bat release-windows/
+          cp -r natives-windows release-windows/
+          cd release-windows
+          zip -r ../AugustusX-Windows.zip *
+          cd ..
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          name: Augustus X Client ${{ github.ref_name }}
+          draft: false
+          prerelease: false
+          generate_release_notes: true
+          files: |
+            out/artifacts/AugustusX_jar/Client.jar
+            AugustusX-Linux.tar.gz
+            AugustusX-Windows.zip

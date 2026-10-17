@@ -13,10 +13,10 @@
 *.rar
 *.7z
 *.zip
+*.tar.gz
 !/lib/*.zip
 AugustusX-Linux.jar
 Client.jar
-natives-linux
 
 # IntelliJ IDEA project files
 .idea/workspace.xml
